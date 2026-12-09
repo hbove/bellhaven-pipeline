@@ -17,7 +17,7 @@
 {% if rows %}
 <div class="tablebox">
 <table class="list">
-  <thead><tr><th>Account</th><th>Parent Account</th><th>Bucket</th><th>Proposed change</th><th>Supporting evidence</th><th>Status</th></tr></thead>
+  <thead><tr><th>Parent Account</th><th>Account</th><th>Bucket</th><th>Proposed change</th><th>Supporting evidence</th><th>Status</th></tr></thead>
   <tbody>
   {% for p in rows %}
   {% set href = url_for('review_page', proposal_id=p.proposal_id) %}
@@ -27,13 +27,13 @@
   {% for item in items %}
   <tr class="click {{ 'cont' if not loop.first }} {{ 'grp-end' if loop.last }}" onclick="location.href='{{ href }}'">
     {% if loop.first %}
+    <td rowspan="{{ n }}">{% if acct and acct.parent_name %}<a href="{{ href }}" style="text-decoration:none">{{ acct.parent_name|replace(' (Parent Account)', '') }}</a>{% elif acct %}<span class="note">No parent</span>{% else %}<span class="note">&mdash;</span>{% endif %}</td>
     <td class="name" rowspan="{{ n }}">
       <a href="{{ href }}">{{ p.account_name or p.location }}</a>
       {% if not p.account_id %}<div class="note">Not in the CRM yet</div>{% endif %}
       {% if p.location and p.account_name and p.location != p.account_name %}<div class="note">Website: {{ p.location }}</div>{% endif %}
       {% if not p.location %}<div class="note">Not on the website</div>{% endif %}
     </td>
-    <td rowspan="{{ n }}">{% if acct and acct.parent_name %}<a href="{{ href }}" style="text-decoration:none">{{ acct.parent_name|replace(' (Parent Account)', '') }}</a>{% elif acct %}<span class="note">No parent</span>{% else %}<span class="note">&mdash;</span>{% endif %}</td>
     <td rowspan="{{ n }}">{{ bucket_pill(p) }}</td>
     {% endif %}
     <td>{{ item.line }}</td>
