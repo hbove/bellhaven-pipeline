@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Decisions</h2>
+{% if not records %}<div class="empty">No decisions yet.</div>{% endif %}
+{% for pid, r in records %}
+<details>
+  <summary>{{ r.decided_at }} &middot; <b>{{ r.state }}</b> &middot; {{ r.snapshot.location or r.snapshot.account_name }}: {{ r.snapshot.summary }}</summary>
+  <div class="sub">{{ pid }}</div>
+  {% if r.reason %}<p>Reason: {{ r.reason }}</p>{% endif %}
+  {% if r.error %}<div class="banner bad">{{ r.error }}</div>{% endif %}
+  {% if r.result %}
+    <p>{{ 'Verified in the CRM.' if r.result.verified else 'Verification found differences:' }}</p>
+    {% if r.result.problems %}<pre>{{ r.result.problems | tojson(indent=2) }}</pre>{% endif %}
+    <b>Requests sent</b>
+    <pre>{{ r.result.requests | tojson(indent=2) }}</pre>
+  {% endif %}
+</details>
+{% endfor %}
+
+<h2>Audit log (latest events)</h2>
+<table>
+  <tr><th>Time</th><th>Event</th><th>Proposal</th><th>Details</th></tr>
+  {% for e in audit %}
+  <tr><td>{{ e.time }}</td><td>{{ e.event }}</td><td class="sub">{{ e.proposal_id or '' }}</td><td class="sub">{{ e.summary or e.reason or e.location or '' }}</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

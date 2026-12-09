@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "_macros.html" import list_table with context %}
+{% block content %}
+<h1>Review queue</h1>
+<p class="count">{{ counts.to_review }} to review &middot; {{ counts.applied }} applied &middot; {{ counts.rejected }} rejected &middot; {{ counts.no_change }} need no change</p>
+
+<form class="search" method="get" action="{{ url_for('index') }}">
+  <input type="text" name="q" value="{{ q }}" placeholder="Search account name">
+  <select name="bucket">
+    <option value="">All buckets</option>
+    {% for b in buckets if b != 'Confident match' %}<option value="{{ b }}" {{ 'selected' if bucket == b }}>{{ b }}</option>{% endfor %}
+  </select>
+  <button class="primary">Search</button>
+  {% if q or bucket %}<a href="{{ url_for('index') }}">Clear</a>{% endif %}
+</form>
+<form method="post" action="{{ url_for('refresh') }}" style="margin:-6px 0 16px"><button>Refresh CRM data</button> <span class="note">Read-only: re-pulls accounts and contacts.</span></form>
+
+{{ list_table(queue, 'Nothing left to review here.') }}
+
+{% if rejected %}
+<details class="more"><summary>Rejected ({{ rejected|length }})</summary>{{ list_table(rejected) }}</details>
+{% endif %}
+<details class="more"><summary>Confident matches and items needing no change ({{ no_change|length }})</summary>{{ list_table(no_change) }}</details>
+<script>
+function decide(sel) {
+  var choice = sel.value;
+  if (!choice) return;
+  var change = sel.dataset.change;
+  var msg;
+  if (choice === 'approve' && sel.dataset.flagged === '1') {
+    msg = 'Open the detail page to check the evidence and confirm?';
+  } else if (choice === 'approve') {
+    {% if dry_run %}msg = 'Dry run: show what would be sent for:\n\n' + change + '\n\nNothing is written.';
+    {% else %}msg = 'Approve and WRITE to the CRM:\n\n' + change + '?';{% endif %}
+  } else {
+    msg = 'Reject:\n\n' + change + '?';
+  }
+  if (confirm(msg)) { sel.form.submit(); } else { sel.value = ''; }
+}
+</script>
+{% endblock %}

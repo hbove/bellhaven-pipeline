@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dry run: nothing was sent</h2>
+<p>All safety checks passed for <b>{{ p.location or p.account_name }}</b>. With <code>--live</code>, approving would make these requests, in order:</p>
+{% for s in result.plan %}
+<div class="step">
+  <b>Step {{ loop.index }}: {{ s.account }}</b> <span class="sub">&middot; {{ s.method }} {{ s.path }}</span>
+  {% if s.body %}<pre>{{ s.body | tojson(indent=2) }}</pre>{% endif %}
+  {% if s.note %}<div class="sub">{{ s.note }}</div>{% endif %}
+</div>
+{% endfor %}
+<p class="sub">No decision was recorded, so this proposal is still in the queue.</p>
+<p><a class="btn primary" href="{{ url_for('index') }}">Back to the queue</a></p>
+{% endblock %}

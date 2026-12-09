@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellhaven review</title>
+<style>
+  :root { --bg:#eef1f4; --card:#fff; --ink:#1f2933; --muted:#64707d; --line:#e1e5ea; --link:#1d4e74; --head:#f6f8fa;
+          --green:#1f7a45; --greenbg:#e3f3e9; --amber:#8a5200; --amberbg:#fdf1d8; --red:#b42318; --redbg:#fbe7e5;
+          --blue:#1d4e74; --bluebg:#e4edf6; --purple:#5b2f91; --purplebg:#efe7f9; --gray:#4b5563; --graybg:#eceff3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  a { color:var(--link); }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  header { background:var(--card); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; gap:22px; height:52px; }
+  header b { font-size:16px; } header a { color:var(--muted); text-decoration:none; } header a:hover { color:var(--ink); }
+  .mode { font-size:13px; font-weight:600; text-align:center; padding:6px 0; }
+  .mode.dry { background:var(--amberbg); color:var(--amber); } .mode.live { background:var(--redbg); color:var(--red); }
+  main { padding:24px 0 60px; }
+  h1 { font-size:26px; margin:0 0 6px; } h2 { font-size:18px; }
+  h2.section { font-size:15px; text-transform:uppercase; letter-spacing:.02em; color:#3d4852; margin:28px 0 10px; }
+  .count, .id { color:var(--muted); margin:0 0 16px; } .crumb { margin-bottom:8px; color:var(--muted); } .crumb a { text-decoration:none; }
+  .flash { background:var(--greenbg); color:var(--green); border:1px solid #bfe2cc; padding:10px 14px; border-radius:8px; margin-bottom:14px; }
+  .flash.bad { background:var(--redbg); color:var(--red); border-color:#f3c6c1; }
+
+  /* search row */
+  form.search { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; align-items:center; }
+  form.search input, form.search select { font:inherit; padding:8px 12px; border:1px solid #cfd6de; border-radius:6px; background:#fff; color:var(--ink); }
+  form.search input { width:320px; max-width:100%; }
+  .btn, button { font:inherit; font-weight:600; padding:8px 16px; border-radius:6px; border:1px solid #cfd6de; background:#fff; color:var(--ink); cursor:pointer; text-decoration:none; display:inline-block; }
+  .btn.primary, button.primary { background:var(--link); border-color:var(--link); color:#fff; }
+  button.danger { color:var(--red); } button:disabled { opacity:.45; cursor:not-allowed; }
+
+  /* tables, CRM style */
+  .tablebox { background:var(--card); border:1px solid var(--line); border-radius:8px; overflow-x:auto; }
+  table.list, table { border-collapse:collapse; width:100%; }
+  table.list th { text-align:left; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:#4b5563;
+                  background:var(--head); padding:10px 14px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  table.list td { padding:10px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+  table.list tr:last-child td { border-bottom:0; }
+  table.list tr.click:hover td { background:#f7f9fb; cursor:pointer; }
+  td.name a { font-weight:700; text-decoration:none; } td.muted { color:var(--muted); }
+  .note, .sub { color:var(--muted); font-size:13px; }
+
+  /* pills */
+  .pill { display:inline-block; font-size:11px; font-weight:600; padding:2px 9px; border-radius:99px; white-space:nowrap; }
+  .p-green { background:var(--greenbg); color:var(--green); } .p-amber { background:var(--amberbg); color:var(--amber); }
+  .p-red { background:var(--redbg); color:var(--red); } .p-blue { background:var(--bluebg); color:var(--blue); }
+  .p-purple { background:var(--purplebg); color:var(--purple); } .p-gray { background:var(--graybg); color:var(--gray); }
+
+  /* detail card: labeled field grid */
+  .card, .step { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:20px 22px; }
+  .step { margin:10px 0; padding:14px 18px; }
+  .grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); column-gap:30px; }
+  .field { padding:10px 0; border-bottom:1px solid var(--line); min-width:0; }
+  .field .k { font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin-bottom:3px; }
+  .field .v { overflow-wrap:anywhere; }
+  .banner { border-radius:8px; padding:10px 14px; margin:14px 0; }
+  .banner.amber, .banner.warn { background:var(--amberbg); color:var(--amber); } .banner.red, .banner.bad { background:var(--redbg); color:var(--red); }
+  .actions { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .actions input[type=text] { font:inherit; padding:8px 12px; border:1px solid #cfd6de; border-radius:6px; width:260px; max-width:100%; }
+  details { margin-top:14px; } details.more { margin-top:24px; }
+  details.more > summary { cursor:pointer; font-weight:700; text-transform:uppercase; font-size:14px; color:#3d4852; margin-bottom:10px; }
+  pre { background:var(--head); border:1px solid var(--line); padding:10px; border-radius:6px; overflow:auto; font-size:12px; }
+  code { font-size:12px; }
+  .empty { color:var(--muted); text-align:center; padding:28px; }
+  .meta { display:flex; gap:10px; align-items:center; margin:-6px 0 16px; }
+  h3.sub-section { font-size:14px; text-transform:uppercase; letter-spacing:.02em; color:#4b5563; margin:22px 0 10px; }
+  .stephead { margin:14px 0 8px; display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
+  .field.chg { background:#fff8e6; box-shadow:-10px 0 0 #fff8e6, 10px 0 0 #fff8e6; border-bottom-color:#f0d9a6; }
+  .field.chg .v { font-weight:700; }
+  .tag { display:inline-block; margin-left:6px; font-size:10px; font-weight:700; color:var(--amber); background:var(--amberbg); padding:0 6px; border-radius:99px; letter-spacing:.02em; }
+  .was { font-size:12px; color:var(--muted); text-decoration:line-through; margin-top:2px; }
+  .card.namechg { padding:6px 22px; margin-bottom:8px; } .card.namechg .field { border-bottom:0; }
+  .status-select { font:inherit; font-size:13px; font-weight:600; padding:4px 8px; border-radius:99px; border:1px solid #cfd6de; background:var(--graybg); color:var(--gray); cursor:pointer; }
+  .status-select.flag { background:var(--amberbg); color:var(--amber); border-color:#f0d9a6; }
+  table.list tr.cont td { border-top:1px dashed var(--line); }
+  table.list tr.click:not(.grp-end) td { border-bottom:0; }
+  table.list tr.grp-end td, table.list td[rowspan] { border-bottom:1px solid var(--line) !important; }
+  td.ev { color:var(--muted); font-size:13px; }
+  .chline + .chline { margin-top:4px; }
+  .was-inline { color:var(--muted); font-size:13px; }
+  table.evidence td.src { width:220px; white-space:nowrap; }
+  table.evidence td.k { width:200px; color:var(--muted); font-weight:600; }
+  @media (max-width:760px) { .grid { grid-template-columns:1fr; } form.search input { width:100%; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Bellhaven review</b><a href="{{ url_for('index') }}">Queue</a><a href="{{ url_for('history') }}">History</a></div></header>
+{% if dry_run %}<div class="mode dry">DRY RUN: Approve shows what would be sent and writes nothing. Start the app without --dry-run to write.</div>
+{% endif %}
+<main><div class="wrap">
+{% for message in get_flashed_messages() %}<div class="flash {{ 'bad' if message.startswith(('Blocked','Nothing was written','The write did not')) }}">{{ message }}</div>{% endfor %}
+{% block content %}{% endblock %}
+</div></main>
+</body>
+</html>

@@ -1,0 +1,207 @@
+{
+  "decisions": {
+    "fix:bellhaven-of-portsmouth:001CF3LDWVRGL09P4F": {
+      "state": "applied",
+      "decided_at": "2026-12-09T20:48:16+00:00",
+      "fingerprint": "7bea8e07f079",
+      "snapshot": {
+        "bucket": "Match, Needs Update",
+        "location": "Bellhaven of Portsmouth",
+        "account_id": "001CF3LDWVRGL09P4F",
+        "account_name": "Bellhaven of Portsmouth",
+        "summary": "ZIP corrected from 45626 to 45662",
+        "changes": [
+          {
+            "op": "update_account",
+            "account_id": "001CF3LDWVRGL09P4F",
+            "fields": {
+              "billing_zip": "45662",
+              "note": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+            },
+            "before": {
+              "billing_zip": "45626",
+              "note": ""
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "update",
+            "method": "PATCH",
+            "path": "/accounts/001CF3LDWVRGL09P4F",
+            "account": "Bellhaven of Portsmouth",
+            "rows": [
+              {
+                "field": "billing_zip",
+                "live": "45626",
+                "new": "45662"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+              }
+            ],
+            "body": {
+              "billing_zip": "45662",
+              "note": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "PATCH",
+            "path": "/accounts/001CF3LDWVRGL09P4F",
+            "body": {
+              "billing_zip": "45662",
+              "note": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+            },
+            "result": "ok"
+          }
+        ],
+        "refs": {},
+        "verified": true,
+        "problems": []
+      },
+      "refs": {}
+    },
+    "new:bellhaven-of-batavia": {
+      "state": "applied",
+      "decided_at": "2026-12-09T20:49:47+00:00",
+      "fingerprint": "88a9d7718bf4",
+      "snapshot": {
+        "bucket": "No CRM account yet",
+        "location": "Bellhaven of Batavia",
+        "account_id": null,
+        "account_name": null,
+        "summary": "Create a new account under Bellhaven Senior Living",
+        "changes": [
+          {
+            "op": "create_account",
+            "ref": "new_account",
+            "fields": {
+              "name": "Bellhaven of Batavia",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "2000 Hospital Dr",
+              "billing_city": "Batavia",
+              "billing_state": "OH",
+              "billing_zip": "45103",
+              "care_type": "Skilled Nursing",
+              "phone": "(231) 698-3092",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "create",
+            "method": "POST",
+            "path": "/accounts",
+            "account": "New account: Bellhaven of Batavia",
+            "rows": [
+              {
+                "field": "name",
+                "live": "",
+                "new": "Bellhaven of Batavia"
+              },
+              {
+                "field": "parent_id",
+                "live": "",
+                "new": "0015QAPLGS3FVYEEEM"
+              },
+              {
+                "field": "billing_street",
+                "live": "",
+                "new": "2000 Hospital Dr"
+              },
+              {
+                "field": "billing_city",
+                "live": "",
+                "new": "Batavia"
+              },
+              {
+                "field": "billing_state",
+                "live": "",
+                "new": "OH"
+              },
+              {
+                "field": "billing_zip",
+                "live": "",
+                "new": "45103"
+              },
+              {
+                "field": "care_type",
+                "live": "",
+                "new": "Skilled Nursing"
+              },
+              {
+                "field": "phone",
+                "live": "",
+                "new": "(231) 698-3092"
+              },
+              {
+                "field": "status",
+                "live": "",
+                "new": "Active"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Created from the Bellhaven website; no matching CRM account was found."
+              }
+            ],
+            "body": {
+              "name": "Bellhaven of Batavia",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "2000 Hospital Dr",
+              "billing_city": "Batavia",
+              "billing_state": "OH",
+              "billing_zip": "45103",
+              "care_type": "Skilled Nursing",
+              "phone": "(231) 698-3092",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "POST",
+            "path": "/accounts",
+            "body": {
+              "name": "Bellhaven of Batavia",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "2000 Hospital Dr",
+              "billing_city": "Batavia",
+              "billing_state": "OH",
+              "billing_zip": "45103",
+              "care_type": "Skilled Nursing",
+              "phone": "(231) 698-3092",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            },
+            "result": "0019F0A2A0DCBAA9E4"
+          }
+        ],
+        "refs": {
+          "new_account": "0019F0A2A0DCBAA9E4"
+        },
+        "verified": true,
+        "problems": []
+      },
+      "refs": {
+        "new_account": "0019F0A2A0DCBAA9E4"
+      }
+    }
+  },
+  "overrides": {}
+}

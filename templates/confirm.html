@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% from "_macros.html" import bucket_pill, status_pill with context %}
+
+{% macro value(c) %}
+  {% if c.key == 'status' and c.value != '—' %}<span class="pill {{ 'p-green' if c.value == 'Active' else 'p-red' if c.value == 'Inactive' else 'p-amber' }}">{{ c.value }}</span>
+  {% else %}{{ c.value }}{% endif %}
+{% endmacro %}
+
+{% macro grid(cells, highlight=False) %}
+<div class="card"><div class="grid">
+  {% for c in cells %}
+  <div class="field {{ 'chg' if highlight and c.changed }}">
+    <div class="k">{{ c.label }}{% if highlight and c.changed %} <span class="tag">Changes</span>{% endif %}</div>
+    <div class="v">{{ value(c) }}</div>
+    {% if highlight and c.changed and c.old and c.old != '—' %}<div class="was">was {{ c.old }}</div>{% endif %}
+  </div>
+  {% endfor %}
+</div></div>
+{% endmacro %}
+
+{% block content %}
+{% set title = (account.name if account else (p.location or p.account_name)) %}
+<div class="crumb"><a href="{{ url_for('index') }}">Review queue</a> / {{ title }}</div>
+<h1>{{ title }}</h1>
+<p class="id">{{ account.account_id if account else 'Not in the CRM yet' }}</p>
+<div class="meta">{{ bucket_pill(p) }} {{ status_pill(p) }} <span class="note">Confidence: {{ p.confidence|capitalize }}</span></div>
+
+{% if p.needs_decision %}<div class="banner amber"><b>Check before approving.</b> {% if p.candidates %}Pick the account to keep under "Accounts at this location" before approving.{% else %}Read the evidence before approving.{% endif %}</div>{% endif %}
+{% if p.decision_state in ('failed', 'partial') %}<div class="banner red">Last attempt {{ 'was only partly applied' if p.decision_state == 'partial' else 'failed' }}: {{ p.decision.error }}. Approving again resumes safely.</div>{% endif %}
+{% if p.decision_state == 'changed' %}<div class="banner amber">You rejected an earlier version of this proposal. It has changed since, so it is back for review.</div>{% endif %}
+
+<!-- 1. Current setup: same fields and layout as the Meridian CRM account page -->
+<h2 class="section">Current setup in the CRM</h2>
+{% if current %}
+  {{ grid(current) }}
+  <h3 class="sub-section">Contacts ({{ contacts|length }})</h3>
+  {% if contacts %}
+  <div class="tablebox"><table class="list">
+    <thead><tr><th>Name</th><th>Title</th><th>Email</th><th>Phone</th><th>Status</th></tr></thead>
+    <tbody>{% for c in contacts %}<tr><td>{{ c.name }}</td><td>{{ c.title or '—' }}</td><td>{{ c.email or '—' }}</td><td>{{ c.phone or '—' }}</td>
+      <td><span class="pill {{ 'p-green' if c.is_active in ('True', True) else 'p-red' }}">{{ 'Active' if c.is_active in ('True', True) else 'Inactive' }}</span></td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<div class="tablebox"><div class="empty">No contacts.</div></div>{% endif %}
+{% else %}
+  <div class="tablebox"><div class="empty">No account in the CRM yet.</div></div>
+{% endif %}
+
+<!-- 2. Proposed change: the same card, with changed fields highlighted -->
+<h2 class="section">Proposed change</h2>
+<div style="margin:-4px 0 12px">{% for line in change_lines(p) %}<div class="chline"><b>{{ line }}</b></div>{% endfor %}</div>
+{% if error %}<div class="banner red">{{ error }}</div>{% endif %}
+{% if plan.blocked %}<div class="banner red"><b>Blocked, nothing can be written:</b> {{ plan.blocked }}</div>{% endif %}
+{% for c in cards %}
+  <div class="stephead">
+    {% if cards|length > 1 %}<span class="pill p-gray">Step {{ c.step }}</span>{% endif %}
+    <b>{{ c.action }}:</b> {{ c.name }}
+    <span class="note">&middot; {{ c.account_id }}</span>
+  </div>
+  {% if c.old_name %}
+  <div class="card namechg"><div class="field chg">
+    <div class="k">Account Name <span class="tag">Changes</span></div>
+    <div class="v">{{ c.name }}</div><div class="was">was {{ c.old_name }}</div>
+  </div></div>
+  {% endif %}
+  {{ grid(c.cells, highlight=True) }}
+{% else %}
+  <div class="tablebox"><div class="empty">No change to the CRM.</div></div>
+{% endfor %}
+{% if cards %}<p class="note">Highlighted fields change; "was" shows today's value. The live CRM is checked again at the moment of writing.</p>{% endif %}
+
+<!-- 3. Supporting evidence -->
+<h2 class="section">Supporting evidence</h2>
+<div class="tablebox"><table class="list evidence">
+  <thead><tr><th>Change</th><th>Why</th><th>Source of the correct value</th></tr></thead>
+  <tbody>
+  {% for r in why %}
+  <tr><td class="k">{{ r.change }}</td><td>{{ r.why }}</td>
+      <td class="src">{% if r.source.url %}<a href="{{ r.source.url }}" target="_blank" rel="noopener">{{ r.source.text }}</a>{% else %}{{ r.source.text }}{% endif %}</td></tr>
+  {% else %}
+  <tr><td colspan="3" class="note">No change proposed.</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+<details class="more"><summary>All match checks ({{ evidence|length }})</summary>
+<div class="tablebox"><table class="list evidence"><tbody>
+  {% for head, detail in evidence %}<tr><td class="k">{{ head }}</td><td>{{ detail }}</td></tr>{% endfor %}
+</tbody></table></div>
+</details>
+
+{% if p.candidates %}
+<h2 class="section">Accounts at this location ({{ p.candidates|length }})</h2>
+<form method="post" action="{{ url_for('survivor', proposal_id=p.proposal_id) }}">
+<div class="tablebox"><table class="list">
+  <thead><tr><th>Keep</th><th>Account Name</th><th>Parent Account</th><th>Billing Street</th><th>Billing</th><th>Contacts</th><th>Status</th></tr></thead>
+  <tbody>
+  {% for c in p.candidates %}
+  <tr>
+    <td><input type="radio" name="account_id" value="{{ c.account_id }}" {{ 'checked' if loop.first }}></td>
+    <td><b>{{ c.name }}</b><br><span class="note">{{ c.account_id }}</span></td>
+    <td>{{ c.parent }}</td><td>{{ c.street }}</td><td>{{ c.billing }}</td><td>{{ c.contacts }}</td>
+    <td><span class="pill {{ 'p-green' if c.status == 'Active' else 'p-red' }}">{{ c.status }}</span></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+<div class="actions" style="margin-top:10px"><button>Keep the selected account</button><span class="note">The first row is the current choice. Changing it rebuilds the proposal; nothing is written.</span></div>
+</form>
+{% endif %}
+
+{% if p.action_required and p.decision_state not in ('applied', 'rejected') %}
+<h2 class="section">Decision</h2>
+<div class="card">
+  <form method="post" action="{{ url_for('approve', proposal_id=p.proposal_id) }}">
+    {% if p.needs_decision %}<p style="margin-top:0"><label><input type="checkbox" name="ack" value="1"> I checked the evidence and want to proceed.</label></p>{% endif %}
+    <div class="actions">
+      <button class="primary" {{ 'disabled' if plan.blocked or error }}>{{ 'Approve (dry run: nothing is sent)' if dry_run else 'Approve and write to the CRM' }}</button>
+      <a class="btn" href="{{ url_for('index') }}">Cancel</a>
+    </div>
+  </form>
+  <form method="post" action="{{ url_for('reject', proposal_id=p.proposal_id) }}" class="actions" style="margin-top:14px">
+    <input type="text" name="reason" placeholder="Reason for rejecting (optional)">
+    <button class="danger">Reject</button>
+  </form>
+</div>
+{% elif p.decision_state == 'rejected' %}
+<h2 class="section">Decision</h2>
+<div class="card">Rejected{% if p.decision.reason %}: {{ p.decision.reason }}{% endif %}.
+  <form method="post" action="{{ url_for('undo', proposal_id=p.proposal_id) }}" style="display:inline"><button>Undo rejection</button></form></div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,1189 @@
+{
+  "counts": {
+    "Confident match": 21,
+    "Match, needs a fix": 10,
+    "No CRM account yet": 4,
+    "In CRM, gone from website": 3,
+    "Duplicate": 6
+  },
+  "diagnostics": {
+    "website_locations": 35,
+    "bellhaven_children": 29,
+    "claimed_by_several_locations": {},
+    "bellhaven_named_outside_parent_and_unclaimed": []
+  },
+  "proposals": [
+    {
+      "proposal_id": "ok:bellhaven-at-sycamore-ridge:00191H7JR16471SZ34",
+      "bucket": "Confident match",
+      "location": "Bellhaven at Sycamore Ridge",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-sycamore-ridge",
+      "account_id": "00191H7JR16471SZ34",
+      "account_name": "Bellhaven of Sycamore Ridge",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '7420 Sycamore Ridge Dr', CRM '7420 Sycamore Ridge Dr'",
+        "Name matches after normalizing: website 'Bellhaven at Sycamore Ridge', CRM 'Bellhaven of Sycamore Ridge'",
+        "Same city and state: Miamisburg, OH",
+        "Same ZIP: 45342"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-court-of-altoona:0011D2P3CWSHMF81C8",
+      "bucket": "Confident match",
+      "location": "Bellhaven Court of Altoona",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-court-of-altoona",
+      "account_id": "0011D2P3CWSHMF81C8",
+      "account_name": "Bellhaven Court of Altoona",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '1125 Logan Blvd', CRM '1125 Logan Boulevard'",
+        "Name matches after normalizing: website 'Bellhaven Court of Altoona', CRM 'Bellhaven Court of Altoona'",
+        "Same city and state: Altoona, PA",
+        "Same ZIP: 16602"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-gardens-of-monroe:001U1750VLVJAGG1S5",
+      "bucket": "Confident match",
+      "location": "Bellhaven Gardens of Monroe",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe",
+      "account_id": "001U1750VLVJAGG1S5",
+      "account_name": "Bellhaven Gardens of Monroe",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '750 Stewart Rd', CRM '750 Stewart Rd'",
+        "Name matches after normalizing: website 'Bellhaven Gardens of Monroe', CRM 'Bellhaven Gardens of Monroe'",
+        "Same city and state: Monroe, MI",
+        "Same ZIP: 48162"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-healthcare-centre-of-ashland:001RJ0D7Z5MAZN5HX5",
+      "bucket": "Confident match",
+      "location": "Bellhaven Healthcare Centre of Ashland",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-healthcare-centre-of-ashland",
+      "account_id": "001RJ0D7Z5MAZN5HX5",
+      "account_name": "Bellhaven Health Care Center of Ashland",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '1631 Claremont Ave', CRM '1631 Claremont Ave'",
+        "Name matches after normalizing: website 'Bellhaven Healthcare Centre of Ashland', CRM 'Bellhaven Health Care Center of Ashland'",
+        "Same city and state: Ashland, OH",
+        "Same ZIP: 44805"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-ashtabula:001NXP9X46CWEPSLSV",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Ashtabula",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-ashtabula",
+      "account_id": "001NXP9X46CWEPSLSV",
+      "account_name": "Bellhaven of Ashtabula",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Name matches after normalizing: website 'Bellhaven of Ashtabula', CRM 'Bellhaven of Ashtabula'",
+        "Same city and state: Ashtabula, OH",
+        "Same ZIP: 44004"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-defiance:001R4PXTUD9R6FNN8V",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Defiance",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-defiance",
+      "account_id": "001R4PXTUD9R6FNN8V",
+      "account_name": "Bellhaven of Defiance",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '700 Carpenter Rd', CRM '700 Carpenter Road'",
+        "Name matches after normalizing: website 'Bellhaven of Defiance', CRM 'Bellhaven of Defiance'",
+        "Same city and state: Defiance, OH",
+        "Same ZIP: 43512"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-goshen:001JQER1RMYKNRLNME",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Goshen",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-goshen",
+      "account_id": "001JQER1RMYKNRLNME",
+      "account_name": "Bellhaven of Goshen",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '1610 College Ave', CRM '1610 College Avenue'",
+        "Name matches after normalizing: website 'Bellhaven of Goshen', CRM 'Bellhaven of Goshen'",
+        "Same city and state: Goshen, IN",
+        "Same ZIP: 46526"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-kalamazoo:001NSHWKQD0YJLPQ20",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Kalamazoo",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kalamazoo",
+      "account_id": "001NSHWKQD0YJLPQ20",
+      "account_name": "Bellhaven of Kalamazoo",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '3222 Gull Rd', CRM '3222 Gull Road'",
+        "Name matches after normalizing: website 'Bellhaven of Kalamazoo', CRM 'Bellhaven of Kalamazoo'",
+        "Same city and state: Kalamazoo, MI",
+        "Same ZIP: 49048"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-maplewood:001L3LGR6W69J8DYYV",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Maplewood",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-maplewood",
+      "account_id": "001L3LGR6W69J8DYYV",
+      "account_name": "Bellhaven of Maplewood",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '210 Orchard Lane', CRM '210 Orchard Ln'",
+        "Name matches after normalizing: website 'Bellhaven of Maplewood', CRM 'Bellhaven of Maplewood'",
+        "Same city and state: Maplewood, OH",
+        "Same ZIP: 44280",
+        "Left alone: 'Maplewood Senior Care Center' (Stonebridge Eldercare) shares the city and ZIP but has a different name and street, so it is treated as a different facility"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-marion:0015L38R1Z5947ZZP7",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Marion",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marion",
+      "account_id": "0015L38R1Z5947ZZP7",
+      "account_name": "Bellhaven of Marion",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '199 Barks Rd W', CRM '199 Barks Road West'",
+        "Name matches after normalizing: website 'Bellhaven of Marion', CRM 'Bellhaven of Marion'",
+        "Same city and state: Marion, OH",
+        "Same ZIP: 43302"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-meadville:001KC1NG7EZDEKKA3T",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Meadville",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-meadville",
+      "account_id": "001KC1NG7EZDEKKA3T",
+      "account_name": "Bellhaven of Meadville",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '341 Chestnut St', CRM '341 Chestnut Street'",
+        "Name matches after normalizing: website 'Bellhaven of Meadville', CRM 'Bellhaven of Meadville'",
+        "Same city and state: Meadville, PA",
+        "Same ZIP: 16335"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-new-carlisle:001AQGPZ5G5VRES536",
+      "bucket": "Confident match",
+      "location": "Bellhaven of New Carlisle",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-new-carlisle",
+      "account_id": "001AQGPZ5G5VRES536",
+      "account_name": "Bellhaven of New Carlisle",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '875 Elm Street', CRM '875 Elm St'",
+        "Name matches after normalizing: website 'Bellhaven of New Carlisle', CRM 'Bellhaven of New Carlisle'",
+        "Same city and state: New Carlisle, OH",
+        "Same ZIP: 45344"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-owosso:001EGU7BMJ942ZTRE6",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Owosso",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso",
+      "account_id": "001EGU7BMJ942ZTRE6",
+      "account_name": "Bellhaven of Owosso",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '1120 W Main St', CRM '1120 W Main St'",
+        "Name matches after normalizing: website 'Bellhaven of Owosso', CRM 'Bellhaven of Owosso'",
+        "Same city and state: Owosso, MI",
+        "Same ZIP: 48867"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-port-clinton:001UELXDAKFRKB8932",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Port Clinton",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton",
+      "account_id": "001UELXDAKFRKB8932",
+      "account_name": "Bellhaven of Port Clinton",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '1420 Harbor Point Dr', CRM '1420 Harbor Point Dr'",
+        "Name matches after normalizing: website 'Bellhaven of Port Clinton', CRM 'Bellhaven of Port Clinton'",
+        "Same city and state: Port Clinton, OH",
+        "Same ZIP: 43452"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-saline:001MVVAPY6U5TVYRC4",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Saline",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-saline",
+      "account_id": "001MVVAPY6U5TVYRC4",
+      "account_name": "Bellhaven of Saline",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '980 W Michigan Ave', CRM '980 West Michigan Avenue'",
+        "Name matches after normalizing: website 'Bellhaven of Saline', CRM 'Bellhaven of Saline'",
+        "Same city and state: Saline, MI",
+        "Same ZIP: 48176"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-of-wooster:001W5G121A7SMRP58M",
+      "bucket": "Confident match",
+      "location": "Bellhaven of Wooster",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-wooster",
+      "account_id": "001W5G121A7SMRP58M",
+      "account_name": "Bellhaven of Wooster",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '2301 Cleveland Road', CRM '2301 Cleveland Rd'",
+        "Name matches after normalizing: website 'Bellhaven of Wooster', CRM 'Bellhaven of Wooster'",
+        "Same city and state: Wooster, OH",
+        "Same ZIP: 44691"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-rehabilitation-nursing-of-grove-city:001TZCSTBZFM6K5BGN",
+      "bucket": "Confident match",
+      "location": "Bellhaven Rehabilitation & Nursing of Grove City",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-rehabilitation-nursing-of-grove-city",
+      "account_id": "001TZCSTBZFM6K5BGN",
+      "account_name": "Bellhaven Rehab and Nursing of Grove City",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '3985 Broadway', CRM '3985 Broadway'",
+        "Name matches after normalizing: website 'Bellhaven Rehabilitation & Nursing of Grove City', CRM 'Bellhaven Rehab and Nursing of Grove City'",
+        "Same city and state: Grove City, OH",
+        "Same ZIP: 43123"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-shores-of-erie:001CVBBCSDM7YHN220",
+      "bucket": "Confident match",
+      "location": "Bellhaven Shores of Erie",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie",
+      "account_id": "001CVBBCSDM7YHN220",
+      "account_name": "Bellhaven Shores of Erie",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '4930 W Lake Rd', CRM '4930 W Lake Rd'",
+        "Name matches after normalizing: website 'Bellhaven Shores of Erie', CRM 'Bellhaven Shores of Erie'",
+        "Same city and state: Erie, PA",
+        "Same ZIP: 16505"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-terrace-of-akron:0019Y4J61ZBG4R00CD",
+      "bucket": "Confident match",
+      "location": "Bellhaven Terrace of Akron",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-terrace-of-akron",
+      "account_id": "0019Y4J61ZBG4R00CD",
+      "account_name": "Bellhaven Terrace of Akron",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '55 Ridgewood Avenue', CRM '55 Ridgewood Ave'",
+        "Name matches after normalizing: website 'Bellhaven Terrace of Akron', CRM 'Bellhaven Terrace of Akron'",
+        "Same city and state: Akron, OH",
+        "Same ZIP: 44313"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:bellhaven-woods-of-toledo:0014DHACE6WQU3RMM5",
+      "bucket": "Confident match",
+      "location": "Bellhaven Woods of Toledo",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-woods-of-toledo",
+      "account_id": "0014DHACE6WQU3RMM5",
+      "account_name": "Bellhaven Woods of Toledo",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '4850 NW Sylvania Ave', CRM '4850 Northwest Sylvania Avenue'",
+        "Name matches after normalizing: website 'Bellhaven Woods of Toledo', CRM 'Bellhaven Woods of Toledo'",
+        "Same city and state: Toledo, OH",
+        "Same ZIP: 43623"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "ok:the-arbors-at-bellhaven-dayton:0010KJFP601YNTZVDA",
+      "bucket": "Confident match",
+      "location": "The Arbors at Bellhaven - Dayton",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/the-arbors-at-bellhaven-dayton",
+      "account_id": "0010KJFP601YNTZVDA",
+      "account_name": "Arbors at Bellhaven Dayton",
+      "action_required": false,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Matches the website. No change needed.",
+      "evidence": [
+        "Same street address: website '2210 Salem Ave', CRM '2210 Salem Ave'",
+        "Name matches after normalizing: website 'The Arbors at Bellhaven - Dayton', CRM 'Arbors at Bellhaven Dayton'",
+        "Same city and state: Dayton, OH",
+        "Same ZIP: 45406"
+      ],
+      "changes": [],
+      "note": ""
+    },
+    {
+      "proposal_id": "fix:bellhaven-crossings-of-lima:001LGFPBJY4N9MB6KL",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven Crossings of Lima",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-crossings-of-lima",
+      "account_id": "001LGFPBJY4N9MB6KL",
+      "account_name": "Bellhaven Crossings of Lima",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Moved from Harborview Care Group to Bellhaven Senior Living",
+      "evidence": [
+        "Same street address: website '3115 N Cole St', CRM '3115 N Cole St'",
+        "Name matches after normalizing: website 'Bellhaven Crossings of Lima', CRM 'Bellhaven Crossings of Lima'",
+        "Same city and state: Lima, OH",
+        "Same ZIP: 45801",
+        "Parent is 'Harborview Care Group'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $47,000, outstanding AR $0"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001LGFPBJY4N9MB6KL",
+          "fields": {
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+    },
+    {
+      "proposal_id": "fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven Meadows of Findlay",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-meadows-of-findlay",
+      "account_id": "001UKEFGADQ8YCZ4YM",
+      "account_name": "Bellhaven Meadows of Findlay",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Moved from no parent to Bellhaven Senior Living",
+      "evidence": [
+        "Same street address: website '1800 N Blanchard St', CRM '1800 N Blanchard St'",
+        "Name matches after normalizing: website 'Bellhaven Meadows of Findlay', CRM 'Bellhaven Meadows of Findlay'",
+        "Same city and state: Findlay, OH",
+        "Same ZIP: 45840",
+        "Parent is 'no parent'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $22,000, outstanding AR $0"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001UKEFGADQ8YCZ4YM",
+          "fields": {
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-chagrin-falls:001RJU1X4NBWC1Q0G7",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Chagrin Falls",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chagrin-falls",
+      "account_id": "001RJU1X4NBWC1Q0G7",
+      "account_name": "Riverbend Manor Care Center",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Renamed from 'Riverbend Manor Care Center' to match the website",
+      "evidence": [
+        "Same street address: website '150 River St', CRM '150 River St'",
+        "Name differs: website 'Bellhaven of Chagrin Falls', CRM 'Riverbend Manor Care Center'",
+        "Same city and state: Chagrin Falls, OH",
+        "Same ZIP: 44022"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001RJU1X4NBWC1Q0G7",
+          "fields": {
+            "name": "Bellhaven of Chagrin Falls",
+            "note": "Updated from the Bellhaven website: renamed from 'Riverbend Manor Care Center' to match the website."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: renamed from 'Riverbend Manor Care Center' to match the website."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-chesterton:0013NUZQHQUEZ8DXEG",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Chesterton",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chesterton",
+      "account_id": "0013NUZQHQUEZ8DXEG",
+      "account_name": "Chesterton Senior Commons",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Renamed from 'Chesterton Senior Commons' to match the website",
+      "evidence": [
+        "Same street address: website '1250 NW Franklin Street', CRM '1250 Northwest Franklin St'",
+        "Name differs: website 'Bellhaven of Chesterton', CRM 'Chesterton Senior Commons'",
+        "Same city and state: Chesterton, IN",
+        "Same ZIP: 46304"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "0013NUZQHQUEZ8DXEG",
+          "fields": {
+            "name": "Bellhaven of Chesterton",
+            "note": "Updated from the Bellhaven website: renamed from 'Chesterton Senior Commons' to match the website."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: renamed from 'Chesterton Senior Commons' to match the website."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-kettering:0016KTS1UAWBRXS09J",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Kettering",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering",
+      "account_id": "0016KTS1UAWBRXS09J",
+      "account_name": "Kettering Nursing & Rehabilitation",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Moved from no parent to Bellhaven Senior Living; renamed from 'Kettering Nursing & Rehabilitation' to match the website",
+      "evidence": [
+        "Same street address: website '3313 Wilmington Pike', CRM '3313 Wilmington Pike'",
+        "Name differs: website 'Bellhaven of Kettering', CRM 'Kettering Nursing & Rehabilitation'",
+        "Same city and state: Kettering, OH",
+        "Same ZIP: 45429",
+        "Left alone: 'Kettering Senior Campus' (Cedar Trail Communities) shares the city and ZIP but has a different name and street, so it is treated as a different facility",
+        "Parent is 'no parent'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $0, outstanding AR $0"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "0016KTS1UAWBRXS09J",
+          "fields": {
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "name": "Bellhaven of Kettering",
+            "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living; renamed from 'Kettering Nursing & Rehabilitation' to match the website."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living; renamed from 'Kettering Nursing & Rehabilitation' to match the website."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-marietta:001A34WFSUYHCRBLFT",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Marietta",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marietta",
+      "account_id": "001A34WFSUYHCRBLFT",
+      "account_name": "Bellhaven of Marietta",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Billing rule: do not re-parent. Create a new account under Bellhaven Senior Living and point the old account's chow_current_account at it",
+      "evidence": [
+        "Same street address: website '805 Colegate Dr', CRM '805 Colegate Drive'",
+        "Name matches after normalizing: website 'Bellhaven of Marietta', CRM 'Bellhaven of Marietta'",
+        "Same city and state: Marietta, OH",
+        "Same ZIP: 45750",
+        "Parent is 'Cedar Trail Communities'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $51,250, outstanding AR $3,800"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Bellhaven of Marietta",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "805 Colegate Dr",
+            "billing_city": "Marietta",
+            "billing_state": "OH",
+            "billing_zip": "45750",
+            "care_type": "Skilled Nursing",
+            "phone": "(614) 337-1967",
+            "status": "Active",
+            "note": "Created from the Bellhaven website. The existing account 'Bellhaven of Marietta' (001A34WFSUYHCRBLFT) has revenue history and open AR, so it was left under Cedar Trail Communities per the billing procedure and its chow_current_account now points here."
+          }
+        },
+        {
+          "op": "update_account",
+          "account_id": "001A34WFSUYHCRBLFT",
+          "fields": {
+            "chow_current_account": "@new_account"
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website. The existing account 'Bellhaven of Marietta' (001A34WFSUYHCRBLFT) has revenue history and open AR, so it was left under Cedar Trail Communities per the billing procedure and its chow_current_account now points here."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-portsmouth:001CF3LDWVRGL09P4F",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Portsmouth",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-portsmouth",
+      "account_id": "001CF3LDWVRGL09P4F",
+      "account_name": "Bellhaven of Portsmouth",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "ZIP corrected from 45626 to 45662",
+      "evidence": [
+        "Same street address: website '2222 Gallia St', CRM '2222 Gallia St'",
+        "Name matches after normalizing: website 'Bellhaven of Portsmouth', CRM 'Bellhaven of Portsmouth'",
+        "Same city and state: Portsmouth, OH",
+        "ZIP differs: website 45662, CRM 45626"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001CF3LDWVRGL09P4F",
+          "fields": {
+            "billing_zip": "45662",
+            "note": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: ZIP corrected from 45626 to 45662."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-tiffin:001U6RW32TY0WSXZZB",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Tiffin",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-tiffin",
+      "account_id": "001U6RW32TY0WSXZZB",
+      "account_name": "Bellhaven of Tiffin",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Billing rule: do not re-parent. Create a new account under Bellhaven Senior Living and point the old account's chow_current_account at it",
+      "evidence": [
+        "Same street address: website '45 St Lawrence Dr', CRM '45 St Lawrence Dr'",
+        "Name matches after normalizing: website 'Bellhaven of Tiffin', CRM 'Bellhaven of Tiffin'",
+        "Same city and state: Tiffin, OH",
+        "Same ZIP: 44883",
+        "Parent is 'Cedar Trail Communities'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $84,000, outstanding AR $12,400"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Bellhaven of Tiffin",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "45 St Lawrence Dr",
+            "billing_city": "Tiffin",
+            "billing_state": "OH",
+            "billing_zip": "44883",
+            "care_type": "Skilled Nursing",
+            "phone": "(260) 589-2589",
+            "status": "Active",
+            "note": "Created from the Bellhaven website. The existing account 'Bellhaven of Tiffin' (001U6RW32TY0WSXZZB) has revenue history and open AR, so it was left under Cedar Trail Communities per the billing procedure and its chow_current_account now points here."
+          }
+        },
+        {
+          "op": "update_account",
+          "account_id": "001U6RW32TY0WSXZZB",
+          "fields": {
+            "chow_current_account": "@new_account"
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website. The existing account 'Bellhaven of Tiffin' (001U6RW32TY0WSXZZB) has revenue history and open AR, so it was left under Cedar Trail Communities per the billing procedure and its chow_current_account now points here."
+    },
+    {
+      "proposal_id": "fix:bellhaven-of-zanesville:001H1JMVZWP46D5VUF",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven of Zanesville",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-zanesville",
+      "account_id": "001H1JMVZWP46D5VUF",
+      "account_name": "Cedar Trail of Zanesville",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Moved from Cedar Trail Communities to Bellhaven Senior Living; renamed from 'Cedar Trail of Zanesville' to match the website",
+      "evidence": [
+        "Same street address: website '2680 Maple Ave', CRM '2680 Maple Avenue'",
+        "Name differs: website 'Bellhaven of Zanesville', CRM 'Cedar Trail of Zanesville'",
+        "Same city and state: Zanesville, OH",
+        "Same ZIP: 43701",
+        "Parent is 'Cedar Trail Communities'; this location is on the Bellhaven website",
+        "Billing check: lifetime revenue $0, outstanding AR $0"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001H1JMVZWP46D5VUF",
+          "fields": {
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "name": "Bellhaven of Zanesville",
+            "note": "Updated from the Bellhaven website: moved from Cedar Trail Communities to Bellhaven Senior Living; renamed from 'Cedar Trail of Zanesville' to match the website."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: moved from Cedar Trail Communities to Bellhaven Senior Living; renamed from 'Cedar Trail of Zanesville' to match the website."
+    },
+    {
+      "proposal_id": "fix:bellhaven-willow-creek:0017MN2JYAJBDS8WQZ",
+      "bucket": "Match, needs a fix",
+      "location": "Bellhaven Willow Creek",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-willow-creek",
+      "account_id": "0017MN2JYAJBDS8WQZ",
+      "account_name": "Sunny Acres Retirement Home",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Renamed from 'Sunny Acres Retirement Home' to match the website",
+      "evidence": [
+        "Same street address: website '8060 Willow Creek Ln', CRM '8060 Willow Creek Lane'",
+        "Name differs: website 'Bellhaven Willow Creek', CRM 'Sunny Acres Retirement Home'",
+        "Same city and state: Portage, MI",
+        "Same ZIP: 49024"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "0017MN2JYAJBDS8WQZ",
+          "fields": {
+            "name": "Bellhaven Willow Creek",
+            "note": "Updated from the Bellhaven website: renamed from 'Sunny Acres Retirement Home' to match the website."
+          }
+        }
+      ],
+      "note": "Updated from the Bellhaven website: renamed from 'Sunny Acres Retirement Home' to match the website."
+    },
+    {
+      "proposal_id": "new:amberly-manor",
+      "bucket": "No CRM account yet",
+      "location": "Amberly Manor",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/amberly-manor",
+      "account_id": null,
+      "account_name": null,
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Create a new account under Bellhaven Senior Living",
+      "evidence": [
+        "No CRM account shares this street address or a similar name in Hudson, OH",
+        "Website care offerings: Assisted Living"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Amberly Manor",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "4390 Darrow Rd",
+            "billing_city": "Hudson",
+            "billing_state": "OH",
+            "billing_zip": "44236",
+            "care_type": "Assisted Living",
+            "phone": "(330) 228-4392",
+            "status": "Active",
+            "note": "Created from the Bellhaven website; no matching CRM account was found."
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website; no matching CRM account was found."
+    },
+    {
+      "proposal_id": "new:bellhaven-at-union-square",
+      "bucket": "No CRM account yet",
+      "location": "Bellhaven at Union Square",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square",
+      "account_id": null,
+      "account_name": null,
+      "action_required": true,
+      "confidence": "low",
+      "needs_decision": true,
+      "summary": "Create a new account under Bellhaven Senior Living (check the possible existing account first)",
+      "evidence": [
+        "No CRM account shares this street address or a similar name in New Albany, OH",
+        "Website care offerings: Assisted Living",
+        "Possible existing account, verify first: 'Union Square Senior Living' (Juniper Point Healthcare) has the same city and ZIP but a different name and street"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Bellhaven at Union Square",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "118 Union Square Dr",
+            "billing_city": "New Albany",
+            "billing_state": "OH",
+            "billing_zip": "43054",
+            "care_type": "Assisted Living",
+            "phone": "(330) 519-9639",
+            "status": "Active",
+            "note": "Created from the Bellhaven website; no matching CRM account was found."
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website; no matching CRM account was found."
+    },
+    {
+      "proposal_id": "new:bellhaven-of-batavia",
+      "bucket": "No CRM account yet",
+      "location": "Bellhaven of Batavia",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia",
+      "account_id": null,
+      "account_name": null,
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Create a new account under Bellhaven Senior Living",
+      "evidence": [
+        "No CRM account shares this street address or a similar name in Batavia, OH",
+        "Website care offerings: Short-Term Rehabilitation & Nursing"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Bellhaven of Batavia",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "2000 Hospital Dr",
+            "billing_city": "Batavia",
+            "billing_state": "OH",
+            "billing_zip": "45103",
+            "care_type": "Skilled Nursing",
+            "phone": "(231) 698-3092",
+            "status": "Active",
+            "note": "Created from the Bellhaven website; no matching CRM account was found."
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website; no matching CRM account was found."
+    },
+    {
+      "proposal_id": "new:bellhaven-of-carlisle",
+      "bucket": "No CRM account yet",
+      "location": "Bellhaven of Carlisle",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle",
+      "account_id": null,
+      "account_name": null,
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Create a new account under Bellhaven Senior Living",
+      "evidence": [
+        "No CRM account shares this street address or a similar name in Carlisle, PA",
+        "Website care offerings: Short-Term Rehabilitation & Nursing"
+      ],
+      "changes": [
+        {
+          "op": "create_account",
+          "ref": "new_account",
+          "fields": {
+            "name": "Bellhaven of Carlisle",
+            "parent_id": "0015QAPLGS3FVYEEEM",
+            "billing_street": "640 Walnut Bottom Rd",
+            "billing_city": "Carlisle",
+            "billing_state": "PA",
+            "billing_zip": "17015",
+            "care_type": "Skilled Nursing",
+            "phone": "(260) 386-7765",
+            "status": "Active",
+            "note": "Created from the Bellhaven website; no matching CRM account was found."
+          }
+        }
+      ],
+      "note": "Created from the Bellhaven website; no matching CRM account was found."
+    },
+    {
+      "proposal_id": "gone:00116ETS45BL7DTQP7",
+      "bucket": "In CRM, gone from website",
+      "location": null,
+      "location_url": null,
+      "account_id": "00116ETS45BL7DTQP7",
+      "account_name": "Bellhaven Care Center of Alliance",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Set status to Needs Review with a note",
+      "evidence": [
+        "Child of the Bellhaven parent account, but not matched to any location on the website",
+        "Status Active, lifetime revenue $0, outstanding AR $0, 0 contacts"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "00116ETS45BL7DTQP7",
+          "fields": {
+            "status": "Needs Review",
+            "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+          }
+        }
+      ],
+      "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+    },
+    {
+      "proposal_id": "gone:0016PVXH4B25HWR7QE",
+      "bucket": "In CRM, gone from website",
+      "location": null,
+      "location_url": null,
+      "account_id": "0016PVXH4B25HWR7QE",
+      "account_name": "Bellhaven of Coldwater",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Set status to Needs Review with a note",
+      "evidence": [
+        "Child of the Bellhaven parent account, but not matched to any location on the website",
+        "Status Active, lifetime revenue $0, outstanding AR $0, 0 contacts"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "0016PVXH4B25HWR7QE",
+          "fields": {
+            "status": "Needs Review",
+            "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+          }
+        }
+      ],
+      "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+    },
+    {
+      "proposal_id": "gone:001SXSF4ELF0Z2LGDM",
+      "bucket": "In CRM, gone from website",
+      "location": null,
+      "location_url": null,
+      "account_id": "001SXSF4ELF0Z2LGDM",
+      "account_name": "Bellhaven of Sandusky",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": true,
+      "summary": "Set status to Needs Review with a note",
+      "evidence": [
+        "Child of the Bellhaven parent account, but not matched to any location on the website",
+        "Status Active, lifetime revenue $130,000, outstanding AR $5,200, 1 contacts",
+        "Has billing history: confirm before deactivating"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001SXSF4ELF0Z2LGDM",
+          "fields": {
+            "status": "Needs Review",
+            "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated. Has revenue and/or open AR, so confirm before deactivating."
+          }
+        }
+      ],
+      "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated. Has revenue and/or open AR, so confirm before deactivating."
+    },
+    {
+      "proposal_id": "dup:bellhaven-gardens-of-monroe:0011AB44D05WLA9HTX",
+      "bucket": "Duplicate",
+      "location": "Bellhaven Gardens of Monroe",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe",
+      "account_id": "0011AB44D05WLA9HTX",
+      "account_name": "Cedar Trail of Monroe",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Mark 'Cedar Trail of Monroe' (0011AB44D05WLA9HTX) as a duplicate of 'Bellhaven Gardens of Monroe' (001U1750VLVJAGG1S5) and set it Inactive",
+      "evidence": [
+        "Same street address: website '750 Stewart Rd', CRM '750 Stewart Road'",
+        "Name differs: website 'Bellhaven Gardens of Monroe', CRM 'Cedar Trail of Monroe'",
+        "Same city and state: Monroe, MI",
+        "Same ZIP: 48162",
+        "Keeping 'Bellhaven Gardens of Monroe' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 1 contacts)",
+        "Losing copy 'Cedar Trail of Monroe' (parent Cedar Trail Communities, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "0011AB44D05WLA9HTX",
+          "fields": {
+            "duplicate_of_account": "001U1750VLVJAGG1S5",
+            "status": "Inactive",
+            "note": "Duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5); both describe 'Bellhaven Gardens of Monroe' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5); both describe 'Bellhaven Gardens of Monroe' on the Bellhaven website. Marked Inactive instead of merged."
+    },
+    {
+      "proposal_id": "dup:bellhaven-gardens-of-monroe:00159PL81N38KM4FHM",
+      "bucket": "Duplicate",
+      "location": "Bellhaven Gardens of Monroe",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe",
+      "account_id": "00159PL81N38KM4FHM",
+      "account_name": "Monroe Gardens Care Center",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Mark 'Monroe Gardens Care Center' (00159PL81N38KM4FHM) as a duplicate of 'Bellhaven Gardens of Monroe' (001U1750VLVJAGG1S5) and set it Inactive",
+      "evidence": [
+        "Same street address: website '750 Stewart Rd', CRM '750 Stewart Rd'",
+        "Name differs: website 'Bellhaven Gardens of Monroe', CRM 'Monroe Gardens Care Center'",
+        "Same city and state: Monroe, MI",
+        "Same ZIP: 48162",
+        "Keeping 'Bellhaven Gardens of Monroe' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 1 contacts)",
+        "Losing copy 'Monroe Gardens Care Center' (parent Harborview Care Group, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "00159PL81N38KM4FHM",
+          "fields": {
+            "duplicate_of_account": "001U1750VLVJAGG1S5",
+            "status": "Inactive",
+            "note": "Duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5); both describe 'Bellhaven Gardens of Monroe' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5); both describe 'Bellhaven Gardens of Monroe' on the Bellhaven website. Marked Inactive instead of merged."
+    },
+    {
+      "proposal_id": "dup:bellhaven-of-kettering:001WR41PYNWXCAE2X4",
+      "bucket": "Duplicate",
+      "location": "Bellhaven of Kettering",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering",
+      "account_id": "001WR41PYNWXCAE2X4",
+      "account_name": "Kettering Care Centre",
+      "action_required": true,
+      "confidence": "medium",
+      "needs_decision": true,
+      "summary": "Mark 'Kettering Care Centre' (001WR41PYNWXCAE2X4) as a duplicate of 'Kettering Nursing & Rehabilitation' (0016KTS1UAWBRXS09J) and set it Inactive",
+      "evidence": [
+        "Same street address: website '3313 Wilmington Pike', CRM '3313 Wilmington Pike'",
+        "Name differs: website 'Bellhaven of Kettering', CRM 'Kettering Care Centre'",
+        "Same city and state: Kettering, OH",
+        "Same ZIP: 45429",
+        "Keeping 'Kettering Nursing & Rehabilitation' (parent no parent, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)",
+        "Losing copy 'Kettering Care Centre' (parent Harborview Care Group, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)",
+        "Signals do not clearly pick a survivor: a person should choose"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001WR41PYNWXCAE2X4",
+          "fields": {
+            "duplicate_of_account": "0016KTS1UAWBRXS09J",
+            "status": "Inactive",
+            "note": "Duplicate of Kettering Nursing & Rehabilitation (0016KTS1UAWBRXS09J); both describe 'Bellhaven of Kettering' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Kettering Nursing & Rehabilitation (0016KTS1UAWBRXS09J); both describe 'Bellhaven of Kettering' on the Bellhaven website. Marked Inactive instead of merged."
+    },
+    {
+      "proposal_id": "dup:bellhaven-of-owosso:001QU150PM4Z15UA71",
+      "bucket": "Duplicate",
+      "location": "Bellhaven of Owosso",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso",
+      "account_id": "001QU150PM4Z15UA71",
+      "account_name": "Bellhaven of Owosso",
+      "action_required": true,
+      "confidence": "medium",
+      "needs_decision": true,
+      "summary": "Mark 'Bellhaven of Owosso' (001QU150PM4Z15UA71) as a duplicate of 'Bellhaven of Owosso' (001EGU7BMJ942ZTRE6) and set it Inactive",
+      "evidence": [
+        "Same street address: website '1120 W Main St', CRM '1120 West Main Street'",
+        "Name matches after normalizing: website 'Bellhaven of Owosso', CRM 'Bellhaven of Owosso'",
+        "Same city and state: Owosso, MI",
+        "Same ZIP: 48867",
+        "Keeping 'Bellhaven of Owosso' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 1 contacts)",
+        "Losing copy 'Bellhaven of Owosso' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 1 contacts)",
+        "Signals do not clearly pick a survivor: a person should choose"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001QU150PM4Z15UA71",
+          "fields": {
+            "duplicate_of_account": "001EGU7BMJ942ZTRE6",
+            "status": "Inactive",
+            "note": "Duplicate of Bellhaven of Owosso (001EGU7BMJ942ZTRE6); both describe 'Bellhaven of Owosso' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Bellhaven of Owosso (001EGU7BMJ942ZTRE6); both describe 'Bellhaven of Owosso' on the Bellhaven website. Marked Inactive instead of merged."
+    },
+    {
+      "proposal_id": "dup:bellhaven-of-port-clinton:001JD2MWRA74LTSN24",
+      "bucket": "Duplicate",
+      "location": "Bellhaven of Port Clinton",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton",
+      "account_id": "001JD2MWRA74LTSN24",
+      "account_name": "Harborview Nursing & Rehab of Port Clinton",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Mark 'Harborview Nursing & Rehab of Port Clinton' (001JD2MWRA74LTSN24) as a duplicate of 'Bellhaven of Port Clinton' (001UELXDAKFRKB8932) and set it Inactive",
+      "evidence": [
+        "Same street address: website '1420 Harbor Point Dr', CRM '1420 Harbor Point Drive'",
+        "Name differs: website 'Bellhaven of Port Clinton', CRM 'Harborview Nursing & Rehab of Port Clinton'",
+        "Same city and state: Port Clinton, OH",
+        "Same ZIP: 43452",
+        "Keeping 'Bellhaven of Port Clinton' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 2 contacts)",
+        "Losing copy 'Harborview Nursing & Rehab of Port Clinton' (parent Harborview Care Group, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001JD2MWRA74LTSN24",
+          "fields": {
+            "duplicate_of_account": "001UELXDAKFRKB8932",
+            "status": "Inactive",
+            "note": "Duplicate of Bellhaven of Port Clinton (001UELXDAKFRKB8932); both describe 'Bellhaven of Port Clinton' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Bellhaven of Port Clinton (001UELXDAKFRKB8932); both describe 'Bellhaven of Port Clinton' on the Bellhaven website. Marked Inactive instead of merged."
+    },
+    {
+      "proposal_id": "dup:bellhaven-shores-of-erie:001BLYF02K97SZLZHH",
+      "bucket": "Duplicate",
+      "location": "Bellhaven Shores of Erie",
+      "location_url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie",
+      "account_id": "001BLYF02K97SZLZHH",
+      "account_name": "Harborview Shores of Erie",
+      "action_required": true,
+      "confidence": "high",
+      "needs_decision": false,
+      "summary": "Mark 'Harborview Shores of Erie' (001BLYF02K97SZLZHH) as a duplicate of 'Bellhaven Shores of Erie' (001CVBBCSDM7YHN220) and set it Inactive",
+      "evidence": [
+        "Same street address: website '4930 W Lake Rd', CRM '4930 West Lake Road'",
+        "Name differs: website 'Bellhaven Shores of Erie', CRM 'Harborview Shores of Erie'",
+        "Same city and state: Erie, PA",
+        "Same ZIP: 16505",
+        "Keeping 'Bellhaven Shores of Erie' (parent Bellhaven Senior Living, Active, lifetime revenue $0, outstanding AR $0, 1 contacts)",
+        "Losing copy 'Harborview Shores of Erie' (parent Harborview Care Group, Active, lifetime revenue $0, outstanding AR $0, 0 contacts)"
+      ],
+      "changes": [
+        {
+          "op": "update_account",
+          "account_id": "001BLYF02K97SZLZHH",
+          "fields": {
+            "duplicate_of_account": "001CVBBCSDM7YHN220",
+            "status": "Inactive",
+            "note": "Duplicate of Bellhaven Shores of Erie (001CVBBCSDM7YHN220); both describe 'Bellhaven Shores of Erie' on the Bellhaven website. Marked Inactive instead of merged."
+          }
+        }
+      ],
+      "note": "Duplicate of Bellhaven Shores of Erie (001CVBBCSDM7YHN220); both describe 'Bellhaven Shores of Erie' on the Bellhaven website. Marked Inactive instead of merged."
+    }
+  ]
+}

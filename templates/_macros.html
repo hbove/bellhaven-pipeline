@@ -1,0 +1,66 @@
+{% macro bucket_pill(p) %}
+{% set cls = {'Confident match':'p-green','Match, Needs Update':'p-blue','No CRM account yet':'p-purple','In CRM, gone from website':'p-amber','Duplicate':'p-red'}[p.bucket] %}
+<span class="pill {{ cls }}">{{ p.bucket }}</span>
+{% endmacro %}
+
+{% macro status_pill(p) %}
+{% if not p.action_required %}<span class="pill p-green">No change</span>
+{% elif p.decision_state == 'applied' %}<span class="pill p-green">Applied</span>
+{% elif p.decision_state == 'rejected' %}<span class="pill p-red">Rejected</span>
+{% elif p.decision_state == 'failed' %}<span class="pill p-red">Failed</span>
+{% elif p.decision_state == 'partial' %}<span class="pill p-red">Partly applied</span>
+{% elif p.decision_state == 'changed' %}<span class="pill p-amber">Changed</span>
+{% else %}<span class="pill p-gray">Pending</span>{% endif %}
+{% endmacro %}
+
+{% macro list_table(rows, empty='Nothing here.') %}
+{% if rows %}
+<div class="tablebox">
+<table class="list">
+  <thead><tr><th>Account</th><th>Parent Account</th><th>Bucket</th><th>Proposed change</th><th>Supporting evidence</th><th>Status</th></tr></thead>
+  <tbody>
+  {% for p in rows %}
+  {% set href = url_for('review_page', proposal_id=p.proposal_id) %}
+  {% set acct = crm_account(p.account_id) %}
+  {% set items = change_items(p) %}
+  {% set n = items|length %}
+  {% for item in items %}
+  <tr class="click {{ 'cont' if not loop.first }} {{ 'grp-end' if loop.last }}" onclick="location.href='{{ href }}'">
+    {% if loop.first %}
+    <td class="name" rowspan="{{ n }}">
+      <a href="{{ href }}">{{ p.account_name or p.location }}</a>
+      {% if not p.account_id %}<div class="note">Not in the CRM yet</div>{% endif %}
+      {% if p.location and p.account_name and p.location != p.account_name %}<div class="note">Website: {{ p.location }}</div>{% endif %}
+      {% if not p.location %}<div class="note">Not on the website</div>{% endif %}
+    </td>
+    <td rowspan="{{ n }}">{% if acct and acct.parent_name %}<a href="{{ href }}" style="text-decoration:none">{{ acct.parent_name|replace(' (Parent Account)', '') }}</a>{% elif acct %}<span class="note">No parent</span>{% else %}<span class="note">&mdash;</span>{% endif %}</td>
+    <td rowspan="{{ n }}">{{ bucket_pill(p) }}</td>
+    {% endif %}
+    <td>{{ item.line }}</td>
+    <td class="ev">{% for line in item.evidence %}<div class="chline">{{ line }}</div>{% endfor %}</td>
+    {% if loop.first %}
+    <td rowspan="{{ n }}" onclick="event.stopPropagation()" style="cursor:default">
+      {% if p.action_required and p.decision_state not in ('applied', 'rejected') %}
+      <form method="post" action="{{ url_for('decide', proposal_id=p.proposal_id) }}" class="decide">
+        <select name="decision" class="status-select"
+                data-change="{{ change_lines(p)|join('\n') }}" data-flagged="{{ 1 if p.needs_decision else 0 }}"
+                onchange="decide(this)">
+          <option value="" selected>Pending</option>
+          <option value="approve">Approve</option>
+          <option value="reject">Reject</option>
+        </select>
+      </form>
+      {% if n > 1 %}<div class="note" style="margin-top:6px">Covers all {{ n }} changes</div>{% endif %}
+      {% else %}{{ status_pill(p) }}{% endif %}
+    </td>
+    {% endif %}
+  </tr>
+  {% endfor %}
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}<div class="tablebox"><div class="empty">{{ empty }}</div></div>{% endif %}
+{% endmacro %}
+
+{% macro money(v) %}{% if v in (None, '') %}&mdash;{% else %}${{ '{:,.0f}'.format(v|float) }}{% endif %}{% endmacro %}
