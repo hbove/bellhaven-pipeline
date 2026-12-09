@@ -10,7 +10,6 @@ Pipeline (built step by step):
 4. **Review app** - `app.py` (approve / reject, the only thing that writes, done)
 5. **Daily run** - `run_pipeline.py` + `schedule/` (done; schedule files are not switched on)
 
-Judgment calls are tracked in `ASSUMPTIONS.md`.
 
 ## One-time setup (Terminal, from this folder)
 
