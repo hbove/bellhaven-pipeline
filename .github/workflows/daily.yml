@@ -1,5 +1,3 @@
-# Bellhaven daily pipeline on GitHub Actions.
-#
 # The daily schedule is OFF: the `schedule:` lines are commented out, so this only runs when
 # someone clicks "Run workflow" on the repo's Actions tab. To make it daily, uncomment them.
 #
