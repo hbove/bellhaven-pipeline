@@ -1,5 +1,3 @@
-# Copy of .github/workflows/daily.yml. GitHub only reads workflows from .github/workflows/, so move it there
-# when the repo is pushed:  mkdir -p .github/workflows && cp schedule/github-actions-daily.yml .github/workflows/daily.yml
 # Bellhaven daily pipeline on GitHub Actions.
 #
 # The daily schedule is OFF: the `schedule:` lines are commented out, so this only runs when

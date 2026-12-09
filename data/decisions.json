@@ -201,6 +201,75 @@
       "refs": {
         "new_account": "0019F0A2A0DCBAA9E4"
       }
+    },
+    "fix:bellhaven-crossings-of-lima:001LGFPBJY4N9MB6KL": {
+      "state": "applied",
+      "decided_at": "2026-12-09T20:55:55+00:00",
+      "fingerprint": "d479e71346f6",
+      "snapshot": {
+        "bucket": "Match, Needs Update",
+        "location": "Bellhaven Crossings of Lima",
+        "account_id": "001LGFPBJY4N9MB6KL",
+        "account_name": "Bellhaven Crossings of Lima",
+        "summary": "Moved from Harborview Care Group to Bellhaven Senior Living",
+        "changes": [
+          {
+            "op": "update_account",
+            "account_id": "001LGFPBJY4N9MB6KL",
+            "fields": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+            },
+            "before": {
+              "parent_id": "001FJZYHR7MLFMNPLL",
+              "note": ""
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "update",
+            "method": "PATCH",
+            "path": "/accounts/001LGFPBJY4N9MB6KL",
+            "account": "Bellhaven Crossings of Lima",
+            "rows": [
+              {
+                "field": "parent_id",
+                "live": "001FJZYHR7MLFMNPLL",
+                "new": "0015QAPLGS3FVYEEEM"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+              }
+            ],
+            "body": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "PATCH",
+            "path": "/accounts/001LGFPBJY4N9MB6KL",
+            "body": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living."
+            },
+            "result": "ok"
+          }
+        ],
+        "refs": {},
+        "verified": true,
+        "problems": []
+      },
+      "refs": {}
     }
   },
   "overrides": {}

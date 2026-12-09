@@ -93,7 +93,7 @@ and print what is new since the last run. It never writes to the CRM; only an Ap
 Schedule configuration (neither is switched on):
 - `schedule/crontab.txt`: the cron line for the reviewer's Mac (daily at 06:30; token read from the macOS
   Keychain). Install with `crontab -e` only if you want it to run on its own.
-- `schedule/github-actions-daily.yml`: the same job on GitHub Actions (copy it to `.github/workflows/daily.yml` when the repo goes on GitHub). The `schedule:` trigger is commented out,
+- `.github/workflows/daily.yml`: the same job on GitHub Actions. The `schedule:` trigger is commented out,
   so it only runs from the "Run workflow" button until someone turns it on.
 
 Cron is the one I'd run today, because the daily job and the review app share one `data/decisions.json`

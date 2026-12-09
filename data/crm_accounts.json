@@ -182,8 +182,8 @@
   {
     "account_id": "001LGFPBJY4N9MB6KL",
     "name": "Bellhaven Crossings of Lima",
-    "parent_id": "001FJZYHR7MLFMNPLL",
-    "parent_name": "Harborview Care Group (Parent Account)",
+    "parent_id": "0015QAPLGS3FVYEEEM",
+    "parent_name": "Bellhaven Senior Living (Parent Account)",
     "billing_street": "3115 N Cole St",
     "billing_city": "Lima",
     "billing_state": "OH",
@@ -195,9 +195,9 @@
     "outstanding_ar": 0,
     "chow_current_account": "",
     "duplicate_of_account": "",
-    "note": "",
+    "note": "Updated from the Bellhaven website: moved from Harborview Care Group to Bellhaven Senior Living.",
     "created_by_candidate": false,
-    "updated_at": "2026-12-09 14:28:36Z"
+    "updated_at": "2026-12-09 20:55:55Z"
   },
   {
     "account_id": "001U1750VLVJAGG1S5",

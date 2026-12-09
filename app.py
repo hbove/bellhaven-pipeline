@@ -254,47 +254,6 @@ def change_title(proposal, names=None):
     return "; ".join(change_lines(proposal, names))
 
 
-def why_short(proposal, account, website, by_id, names, site_count):
-    """One short line per reason, for the queue table."""
-    lines = []
-    for row in why_rows(proposal, account, website, by_id, names, site_count):
-        change = row["change"]
-        if change == "Match":
-            short = {"same street address": "address", "same name": "name", "same ZIP": "ZIP"}
-            lines.append("Website match: same " + ", ".join(short[b] for b in match_basis(proposal) if b in short))
-        elif change == "Parent Account":
-            lines.append("Listed on the Bellhaven website")
-        elif change == "Account Name":
-            lines.append(f"Website name: {website['name']}" if website else "Website name differs")
-        elif change == "Billing ZIP":
-            lines.append(f"Website ZIP: {website['zip']}" if website else "Website ZIP differs")
-        elif change == "Create Account" and account:
-            lines.append(f"Revenue {money_text(account.get('lifetime_revenue'))} + AR "
-                         f"{money_text(account.get('outstanding_ar'))}: Billing SOP")
-        elif change == "Create Account":
-            lines.append("On website; no CRM account found")
-            if proposal.get("needs_decision"):
-                lines.append("Possible existing account: check")
-        elif change == "CHOW Current Account":
-            continue  # covered by the Billing SOP line
-        elif change == "Status" and proposal["bucket"] == ml.GONE:
-            lines.append("Not on the Bellhaven website")
-            if account and (float(account.get("lifetime_revenue") or 0) or float(account.get("outstanding_ar") or 0)):
-                lines.append(f"Has billing: revenue {money_text(account.get('lifetime_revenue'))}, "
-                             f"AR {money_text(account.get('outstanding_ar'))}")
-        elif change == "Duplicate Of":
-            kept = next((c["fields"]["duplicate_of_account"] for c in proposal["changes"]
-                         if "duplicate_of_account" in c.get("fields", {})), "")
-            kept_name = names.get(kept, kept)
-            lines.append(f"Second record of {kept_name}, same location" if kept_name == proposal.get("account_name")
-                         else f"Same location as {kept_name}")
-            if proposal.get("needs_decision"):
-                lines.append("Which copy to keep is unclear")
-        else:
-            lines.append(row["why"])
-    return lines
-
-
 def change_items(proposal, account, website, names, by_id=None):
     """One entry per individual change: the change in plain words plus the evidence for that change."""
     lines = change_lines(proposal, names)
@@ -403,10 +362,6 @@ def create_app(data_dir=DATA_DIR, client=None, dry_run=True):
     app.jinja_env.globals["change_items"] = lambda p: change_items(
         p, review.by_id.get(p["account_id"]),
         next((w for w in review.website if w.get("source_url") == p.get("location_url")), None), review.names, review.by_id)
-    app.jinja_env.globals["why_short"] = lambda p: why_short(
-        p, review.by_id.get(p["account_id"]),
-        next((w for w in review.website if w.get("source_url") == p.get("location_url")), None),
-        review.by_id, review.names, len(review.website))
     app.jinja_env.globals["change_lines"] = lambda proposal: change_lines(proposal, review.names)
     app.jinja_env.globals["crm_account"] = lambda account_id: review.by_id.get(account_id) if account_id else None
     app.jinja_env.globals["dry_run"] = dry_run
