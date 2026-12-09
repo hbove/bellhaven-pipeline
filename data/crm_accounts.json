@@ -169,15 +169,15 @@
     "billing_state": "OH",
     "billing_zip": "44601",
     "care_type": "Skilled Nursing",
-    "status": "Active",
+    "status": "Needs Review",
     "phone": "(734) 358-4538",
     "lifetime_revenue": 0,
     "outstanding_ar": 0,
     "chow_current_account": "",
     "duplicate_of_account": "",
-    "note": "",
+    "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated.",
     "created_by_candidate": false,
-    "updated_at": "2026-12-09 14:28:36Z"
+    "updated_at": "2026-12-09 22:58:41Z"
   },
   {
     "account_id": "0011D2P3CWSHMF81C8",
@@ -262,8 +262,8 @@
   {
     "account_id": "001UKEFGADQ8YCZ4YM",
     "name": "Bellhaven Meadows of Findlay",
-    "parent_id": "",
-    "parent_name": "",
+    "parent_id": "0015QAPLGS3FVYEEEM",
+    "parent_name": "Bellhaven Senior Living (Parent Account)",
     "billing_street": "1800 N Blanchard St",
     "billing_city": "Findlay",
     "billing_state": "OH",
@@ -275,9 +275,9 @@
     "outstanding_ar": 0,
     "chow_current_account": "",
     "duplicate_of_account": "",
-    "note": "",
+    "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living.",
     "created_by_candidate": false,
-    "updated_at": "2026-12-09 14:28:36Z"
+    "updated_at": "2026-12-09 22:58:36Z"
   },
   {
     "account_id": "001TZCSTBZFM6K5BGN",
@@ -398,6 +398,26 @@
     "note": "",
     "created_by_candidate": false,
     "updated_at": "2026-12-09 14:28:36Z"
+  },
+  {
+    "account_id": "0016BEAF7393255426",
+    "name": "Bellhaven at Union Square",
+    "parent_id": "0015QAPLGS3FVYEEEM",
+    "parent_name": "Bellhaven Senior Living (Parent Account)",
+    "billing_street": "118 Union Square Dr",
+    "billing_city": "New Albany",
+    "billing_state": "OH",
+    "billing_zip": "43054",
+    "care_type": "Assisted Living",
+    "status": "Active",
+    "phone": "(330) 519-9639",
+    "lifetime_revenue": 0,
+    "outstanding_ar": 0,
+    "chow_current_account": "",
+    "duplicate_of_account": "",
+    "note": "Created from the Bellhaven website; no matching CRM account was found.",
+    "created_by_candidate": true,
+    "updated_at": "2026-12-09 22:57:27Z"
   },
   {
     "account_id": "001NXP9X46CWEPSLSV",

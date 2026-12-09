@@ -1,17 +1,14 @@
-# Bellhaven daily pipeline: cron schedule for the reviewer's Mac.
+# Bellhaven daily pipeline: runs every day at 06:30 (Mac local time) on the reviewer's Mac.
+# Read only: scrape the website, pull the CRM, match, report what's new. It never writes to the CRM;
+# approvals happen in the review app. Safe to re-run: decided items are never proposed again.
 #
-# NOT INSTALLED. This file does nothing by itself. To turn the schedule on, run `crontab -e`
-# and paste the line at the bottom; `crontab -l` lists it, deleting the line turns it off.
+# Install (adds this line and keeps any other cron jobs you have):
+#   (crontab -l 2>/dev/null | grep -v run_pipeline.py; grep -v '^#' schedule/crontab.txt) | crontab -
+# Check:      crontab -l
+# Turn off:   crontab -l | grep -v run_pipeline.py | crontab -
 #
-# What it runs: run_pipeline.py = scrape the website, pull the CRM (read only), match, and
-# report new proposals. It never writes to the CRM. Approvals happen in the review app.
-#
-# When: 06:30 every day (minute hour day-of-month month day-of-week).
-# Token: cron does not see `export` from Terminal, and the token must never be in the repo,
-#   so it is read from the macOS Keychain. Store it once with:
-#     security add-generic-password -a "$USER" -s bellhaven-token -w 'YOUR_TOKEN'
-# macOS may ask to give cron access to ~/Documents (System Settings > Privacy & Security >
-#   Full Disk Access > add /usr/sbin/cron) the first time.
-# Output is appended to data/daily.log; each run also writes data/runs/YYYY-MM-DD.json.
-#
-# 30 6 * * *  cd "$HOME/Documents/bellhaven-pipeline" && BELLHAVEN_TOKEN="$(security find-generic-password -s bellhaven-token -w)" ./.venv/bin/python run_pipeline.py >> data/daily.log 2>&1
+# The token is read from ~/.bellhaven_token (outside the repo, readable only by you), because cron
+# does not see `export` from Terminal. macOS also needs cron to have Full Disk Access to read
+# ~/Documents (System Settings > Privacy & Security > Full Disk Access > add /usr/sbin/cron).
+# Output: data/daily.log, plus one summary per run in data/runs/.
+30 6 * * * cd "$HOME/Documents/bellhaven-pipeline" && BELLHAVEN_TOKEN="$(cat "$HOME/.bellhaven_token")" ./.venv/bin/python run_pipeline.py >> data/daily.log 2>&1

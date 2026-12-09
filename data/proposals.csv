@@ -1,45 +1,38 @@
-proposal_id,bucket,location,account_name,account_id,action_required,confidence,needs_decision,summary
-ok:bellhaven-at-sycamore-ridge:00191H7JR16471SZ34,Confident match,Bellhaven at Sycamore Ridge,Bellhaven of Sycamore Ridge,00191H7JR16471SZ34,False,high,False,Matches the website. No change needed.
-ok:bellhaven-court-of-altoona:0011D2P3CWSHMF81C8,Confident match,Bellhaven Court of Altoona,Bellhaven Court of Altoona,0011D2P3CWSHMF81C8,False,high,False,Matches the website. No change needed.
-ok:bellhaven-gardens-of-monroe:001U1750VLVJAGG1S5,Confident match,Bellhaven Gardens of Monroe,Bellhaven Gardens of Monroe,001U1750VLVJAGG1S5,False,high,False,Matches the website. No change needed.
-ok:bellhaven-healthcare-centre-of-ashland:001RJ0D7Z5MAZN5HX5,Confident match,Bellhaven Healthcare Centre of Ashland,Bellhaven Health Care Center of Ashland,001RJ0D7Z5MAZN5HX5,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-ashtabula:001NXP9X46CWEPSLSV,Confident match,Bellhaven of Ashtabula,Bellhaven of Ashtabula,001NXP9X46CWEPSLSV,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-defiance:001R4PXTUD9R6FNN8V,Confident match,Bellhaven of Defiance,Bellhaven of Defiance,001R4PXTUD9R6FNN8V,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-goshen:001JQER1RMYKNRLNME,Confident match,Bellhaven of Goshen,Bellhaven of Goshen,001JQER1RMYKNRLNME,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-kalamazoo:001NSHWKQD0YJLPQ20,Confident match,Bellhaven of Kalamazoo,Bellhaven of Kalamazoo,001NSHWKQD0YJLPQ20,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-maplewood:001L3LGR6W69J8DYYV,Confident match,Bellhaven of Maplewood,Bellhaven of Maplewood,001L3LGR6W69J8DYYV,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-marion:0015L38R1Z5947ZZP7,Confident match,Bellhaven of Marion,Bellhaven of Marion,0015L38R1Z5947ZZP7,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-meadville:001KC1NG7EZDEKKA3T,Confident match,Bellhaven of Meadville,Bellhaven of Meadville,001KC1NG7EZDEKKA3T,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-new-carlisle:001AQGPZ5G5VRES536,Confident match,Bellhaven of New Carlisle,Bellhaven of New Carlisle,001AQGPZ5G5VRES536,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-owosso:001EGU7BMJ942ZTRE6,Confident match,Bellhaven of Owosso,Bellhaven of Owosso,001EGU7BMJ942ZTRE6,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-port-clinton:001UELXDAKFRKB8932,Confident match,Bellhaven of Port Clinton,Bellhaven of Port Clinton,001UELXDAKFRKB8932,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-saline:001MVVAPY6U5TVYRC4,Confident match,Bellhaven of Saline,Bellhaven of Saline,001MVVAPY6U5TVYRC4,False,high,False,Matches the website. No change needed.
-ok:bellhaven-of-wooster:001W5G121A7SMRP58M,Confident match,Bellhaven of Wooster,Bellhaven of Wooster,001W5G121A7SMRP58M,False,high,False,Matches the website. No change needed.
-ok:bellhaven-rehabilitation-nursing-of-grove-city:001TZCSTBZFM6K5BGN,Confident match,Bellhaven Rehabilitation & Nursing of Grove City,Bellhaven Rehab and Nursing of Grove City,001TZCSTBZFM6K5BGN,False,high,False,Matches the website. No change needed.
-ok:bellhaven-shores-of-erie:001CVBBCSDM7YHN220,Confident match,Bellhaven Shores of Erie,Bellhaven Shores of Erie,001CVBBCSDM7YHN220,False,high,False,Matches the website. No change needed.
-ok:bellhaven-terrace-of-akron:0019Y4J61ZBG4R00CD,Confident match,Bellhaven Terrace of Akron,Bellhaven Terrace of Akron,0019Y4J61ZBG4R00CD,False,high,False,Matches the website. No change needed.
-ok:bellhaven-woods-of-toledo:0014DHACE6WQU3RMM5,Confident match,Bellhaven Woods of Toledo,Bellhaven Woods of Toledo,0014DHACE6WQU3RMM5,False,high,False,Matches the website. No change needed.
-ok:the-arbors-at-bellhaven-dayton:0010KJFP601YNTZVDA,Confident match,The Arbors at Bellhaven - Dayton,Arbors at Bellhaven Dayton,0010KJFP601YNTZVDA,False,high,False,Matches the website. No change needed.
-fix:bellhaven-crossings-of-lima:001LGFPBJY4N9MB6KL,"Match, needs a fix",Bellhaven Crossings of Lima,Bellhaven Crossings of Lima,001LGFPBJY4N9MB6KL,True,high,False,Moved from Harborview Care Group to Bellhaven Senior Living
-fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM,"Match, needs a fix",Bellhaven Meadows of Findlay,Bellhaven Meadows of Findlay,001UKEFGADQ8YCZ4YM,True,high,False,Moved from no parent to Bellhaven Senior Living
-fix:bellhaven-of-chagrin-falls:001RJU1X4NBWC1Q0G7,"Match, needs a fix",Bellhaven of Chagrin Falls,Riverbend Manor Care Center,001RJU1X4NBWC1Q0G7,True,high,False,Renamed from 'Riverbend Manor Care Center' to match the website
-fix:bellhaven-of-chesterton:0013NUZQHQUEZ8DXEG,"Match, needs a fix",Bellhaven of Chesterton,Chesterton Senior Commons,0013NUZQHQUEZ8DXEG,True,high,False,Renamed from 'Chesterton Senior Commons' to match the website
-fix:bellhaven-of-kettering:0016KTS1UAWBRXS09J,"Match, needs a fix",Bellhaven of Kettering,Kettering Nursing & Rehabilitation,0016KTS1UAWBRXS09J,True,high,False,Moved from no parent to Bellhaven Senior Living; renamed from 'Kettering Nursing & Rehabilitation' to match the website
-fix:bellhaven-of-marietta:001A34WFSUYHCRBLFT,"Match, needs a fix",Bellhaven of Marietta,Bellhaven of Marietta,001A34WFSUYHCRBLFT,True,high,False,Billing rule: do not re-parent. Create a new account under Bellhaven Senior Living and point the old account's chow_current_account at it
-fix:bellhaven-of-portsmouth:001CF3LDWVRGL09P4F,"Match, needs a fix",Bellhaven of Portsmouth,Bellhaven of Portsmouth,001CF3LDWVRGL09P4F,True,high,False,ZIP corrected from 45626 to 45662
-fix:bellhaven-of-tiffin:001U6RW32TY0WSXZZB,"Match, needs a fix",Bellhaven of Tiffin,Bellhaven of Tiffin,001U6RW32TY0WSXZZB,True,high,False,Billing rule: do not re-parent. Create a new account under Bellhaven Senior Living and point the old account's chow_current_account at it
-fix:bellhaven-of-zanesville:001H1JMVZWP46D5VUF,"Match, needs a fix",Bellhaven of Zanesville,Cedar Trail of Zanesville,001H1JMVZWP46D5VUF,True,high,False,Moved from Cedar Trail Communities to Bellhaven Senior Living; renamed from 'Cedar Trail of Zanesville' to match the website
-fix:bellhaven-willow-creek:0017MN2JYAJBDS8WQZ,"Match, needs a fix",Bellhaven Willow Creek,Sunny Acres Retirement Home,0017MN2JYAJBDS8WQZ,True,high,False,Renamed from 'Sunny Acres Retirement Home' to match the website
-new:amberly-manor,No CRM account yet,Amberly Manor,,,True,high,False,Create a new account under Bellhaven Senior Living
-new:bellhaven-at-union-square,No CRM account yet,Bellhaven at Union Square,,,True,low,True,Create a new account under Bellhaven Senior Living (check the possible existing account first)
-new:bellhaven-of-batavia,No CRM account yet,Bellhaven of Batavia,,,True,high,False,Create a new account under Bellhaven Senior Living
-new:bellhaven-of-carlisle,No CRM account yet,Bellhaven of Carlisle,,,True,high,False,Create a new account under Bellhaven Senior Living
-gone:00116ETS45BL7DTQP7,"In CRM, gone from website",,Bellhaven Care Center of Alliance,00116ETS45BL7DTQP7,True,high,False,Set status to Needs Review with a note
-gone:0016PVXH4B25HWR7QE,"In CRM, gone from website",,Bellhaven of Coldwater,0016PVXH4B25HWR7QE,True,high,False,Set status to Needs Review with a note
-gone:001SXSF4ELF0Z2LGDM,"In CRM, gone from website",,Bellhaven of Sandusky,001SXSF4ELF0Z2LGDM,True,high,True,Set status to Needs Review with a note
-dup:bellhaven-gardens-of-monroe:0011AB44D05WLA9HTX,Duplicate,Bellhaven Gardens of Monroe,Cedar Trail of Monroe,0011AB44D05WLA9HTX,True,high,False,Mark 'Cedar Trail of Monroe' (0011AB44D05WLA9HTX) as a duplicate of 'Bellhaven Gardens of Monroe' (001U1750VLVJAGG1S5) and set it Inactive
-dup:bellhaven-gardens-of-monroe:00159PL81N38KM4FHM,Duplicate,Bellhaven Gardens of Monroe,Monroe Gardens Care Center,00159PL81N38KM4FHM,True,high,False,Mark 'Monroe Gardens Care Center' (00159PL81N38KM4FHM) as a duplicate of 'Bellhaven Gardens of Monroe' (001U1750VLVJAGG1S5) and set it Inactive
-dup:bellhaven-of-kettering:001WR41PYNWXCAE2X4,Duplicate,Bellhaven of Kettering,Kettering Care Centre,001WR41PYNWXCAE2X4,True,medium,True,Mark 'Kettering Care Centre' (001WR41PYNWXCAE2X4) as a duplicate of 'Kettering Nursing & Rehabilitation' (0016KTS1UAWBRXS09J) and set it Inactive
-dup:bellhaven-of-owosso:001QU150PM4Z15UA71,Duplicate,Bellhaven of Owosso,Bellhaven of Owosso,001QU150PM4Z15UA71,True,medium,True,Mark 'Bellhaven of Owosso' (001QU150PM4Z15UA71) as a duplicate of 'Bellhaven of Owosso' (001EGU7BMJ942ZTRE6) and set it Inactive
-dup:bellhaven-of-port-clinton:001JD2MWRA74LTSN24,Duplicate,Bellhaven of Port Clinton,Harborview Nursing & Rehab of Port Clinton,001JD2MWRA74LTSN24,True,high,False,Mark 'Harborview Nursing & Rehab of Port Clinton' (001JD2MWRA74LTSN24) as a duplicate of 'Bellhaven of Port Clinton' (001UELXDAKFRKB8932) and set it Inactive
-dup:bellhaven-shores-of-erie:001BLYF02K97SZLZHH,Duplicate,Bellhaven Shores of Erie,Harborview Shores of Erie,001BLYF02K97SZLZHH,True,high,False,Mark 'Harborview Shores of Erie' (001BLYF02K97SZLZHH) as a duplicate of 'Bellhaven Shores of Erie' (001CVBBCSDM7YHN220) and set it Inactive
+proposal_id,bucket,location,account_name,account_id,action_required,decision_state,confidence,needs_decision,summary
+ok:amberly-manor:001AE4827DBBCF032F,Confident match,Amberly Manor,Amberly Manor,001AE4827DBBCF032F,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-at-sycamore-ridge:00191H7JR16471SZ34,Confident match,Bellhaven at Sycamore Ridge,Bellhaven of Sycamore Ridge,00191H7JR16471SZ34,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-at-union-square:0016BEAF7393255426,Confident match,Bellhaven at Union Square,Bellhaven at Union Square,0016BEAF7393255426,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-court-of-altoona:0011D2P3CWSHMF81C8,Confident match,Bellhaven Court of Altoona,Bellhaven Court of Altoona,0011D2P3CWSHMF81C8,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-crossings-of-lima:001LGFPBJY4N9MB6KL,Confident match,Bellhaven Crossings of Lima,Bellhaven Crossings of Lima,001LGFPBJY4N9MB6KL,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-gardens-of-monroe:001U1750VLVJAGG1S5,Confident match,Bellhaven Gardens of Monroe,Bellhaven Gardens of Monroe,001U1750VLVJAGG1S5,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-healthcare-centre-of-ashland:001RJ0D7Z5MAZN5HX5,Confident match,Bellhaven Healthcare Centre of Ashland,Bellhaven Health Care Center of Ashland,001RJ0D7Z5MAZN5HX5,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM,Confident match,Bellhaven Meadows of Findlay,Bellhaven Meadows of Findlay,001UKEFGADQ8YCZ4YM,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-ashtabula:001NXP9X46CWEPSLSV,Confident match,Bellhaven of Ashtabula,Bellhaven of Ashtabula,001NXP9X46CWEPSLSV,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-batavia:0019F0A2A0DCBAA9E4,Confident match,Bellhaven of Batavia,Bellhaven of Batavia,0019F0A2A0DCBAA9E4,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-carlisle:001523EDFA186248B7,Confident match,Bellhaven of Carlisle,Bellhaven of Carlisle,001523EDFA186248B7,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-chagrin-falls:001RJU1X4NBWC1Q0G7,Confident match,Bellhaven of Chagrin Falls,Bellhaven of Chagrin Falls,001RJU1X4NBWC1Q0G7,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-chesterton:0013NUZQHQUEZ8DXEG,Confident match,Bellhaven of Chesterton,Bellhaven of Chesterton,0013NUZQHQUEZ8DXEG,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-defiance:001R4PXTUD9R6FNN8V,Confident match,Bellhaven of Defiance,Bellhaven of Defiance,001R4PXTUD9R6FNN8V,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-goshen:001JQER1RMYKNRLNME,Confident match,Bellhaven of Goshen,Bellhaven of Goshen,001JQER1RMYKNRLNME,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-kalamazoo:001NSHWKQD0YJLPQ20,Confident match,Bellhaven of Kalamazoo,Bellhaven of Kalamazoo,001NSHWKQD0YJLPQ20,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-kettering:0016KTS1UAWBRXS09J,Confident match,Bellhaven of Kettering,Bellhaven of Kettering,0016KTS1UAWBRXS09J,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-maplewood:001L3LGR6W69J8DYYV,Confident match,Bellhaven of Maplewood,Bellhaven of Maplewood,001L3LGR6W69J8DYYV,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-marietta:0017055B23163D5C4E,Confident match,Bellhaven of Marietta,Bellhaven of Marietta,0017055B23163D5C4E,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-marion:0015L38R1Z5947ZZP7,Confident match,Bellhaven of Marion,Bellhaven of Marion,0015L38R1Z5947ZZP7,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-meadville:001KC1NG7EZDEKKA3T,Confident match,Bellhaven of Meadville,Bellhaven of Meadville,001KC1NG7EZDEKKA3T,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-new-carlisle:001AQGPZ5G5VRES536,Confident match,Bellhaven of New Carlisle,Bellhaven of New Carlisle,001AQGPZ5G5VRES536,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-owosso:001EGU7BMJ942ZTRE6,Confident match,Bellhaven of Owosso,Bellhaven of Owosso,001EGU7BMJ942ZTRE6,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-port-clinton:001UELXDAKFRKB8932,Confident match,Bellhaven of Port Clinton,Bellhaven of Port Clinton,001UELXDAKFRKB8932,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-portsmouth:001CF3LDWVRGL09P4F,Confident match,Bellhaven of Portsmouth,Bellhaven of Portsmouth,001CF3LDWVRGL09P4F,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-saline:001MVVAPY6U5TVYRC4,Confident match,Bellhaven of Saline,Bellhaven of Saline,001MVVAPY6U5TVYRC4,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-tiffin:001EC6364158257C34,Confident match,Bellhaven of Tiffin,Bellhaven of Tiffin,001EC6364158257C34,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-wooster:001W5G121A7SMRP58M,Confident match,Bellhaven of Wooster,Bellhaven of Wooster,001W5G121A7SMRP58M,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-of-zanesville:001H1JMVZWP46D5VUF,Confident match,Bellhaven of Zanesville,Bellhaven of Zanesville,001H1JMVZWP46D5VUF,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-rehabilitation-nursing-of-grove-city:001TZCSTBZFM6K5BGN,Confident match,Bellhaven Rehabilitation & Nursing of Grove City,Bellhaven Rehab and Nursing of Grove City,001TZCSTBZFM6K5BGN,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-shores-of-erie:001CVBBCSDM7YHN220,Confident match,Bellhaven Shores of Erie,Bellhaven Shores of Erie,001CVBBCSDM7YHN220,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-terrace-of-akron:0019Y4J61ZBG4R00CD,Confident match,Bellhaven Terrace of Akron,Bellhaven Terrace of Akron,0019Y4J61ZBG4R00CD,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-willow-creek:0017MN2JYAJBDS8WQZ,Confident match,Bellhaven Willow Creek,Bellhaven Willow Creek,0017MN2JYAJBDS8WQZ,False,pending,high,False,Matches the website. No change needed.
+ok:bellhaven-woods-of-toledo:0014DHACE6WQU3RMM5,Confident match,Bellhaven Woods of Toledo,Bellhaven Woods of Toledo,0014DHACE6WQU3RMM5,False,pending,high,False,Matches the website. No change needed.
+ok:the-arbors-at-bellhaven-dayton:0010KJFP601YNTZVDA,Confident match,The Arbors at Bellhaven - Dayton,Arbors at Bellhaven Dayton,0010KJFP601YNTZVDA,False,pending,high,False,Matches the website. No change needed.
+gone:00116ETS45BL7DTQP7,"In CRM, gone from website",,Bellhaven Care Center of Alliance,00116ETS45BL7DTQP7,False,applied,high,False,Already Needs Review. No change needed.
+gone:0016PVXH4B25HWR7QE,"In CRM, gone from website",,Bellhaven of Coldwater,0016PVXH4B25HWR7QE,False,applied,high,False,Already Needs Review. No change needed.

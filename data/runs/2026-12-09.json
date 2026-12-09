@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-09T23:06:53+00:00",
+  "status": "ok",
+  "website": {
+    "communities": 35,
+    "stated": 35,
+    "problems": 0
+  },
+  "crm": {
+    "accounts": 127,
+    "contacts": 56
+  },
+  "proposals": {
+    "buckets": {
+      "Confident match": 35,
+      "Match, Needs Update": 0,
+      "No CRM account yet": 0,
+      "In CRM, gone from website": 2,
+      "Duplicate": 0
+    },
+    "to_review": 0,
+    "new_today": [],
+    "changed_since_rejected": [],
+    "already_decided": 0
+  },
+  "finished": "2026-12-09T23:07:11+00:00"
+}

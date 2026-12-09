@@ -25,3 +25,9 @@
 {"time": "2026-12-09T22:50:56+00:00", "event": "applied", "proposal_id": "new:bellhaven-of-carlisle", "summary": "Create a new account under Bellhaven Senior Living"}
 {"time": "2026-12-09T22:51:00+00:00", "event": "applied", "proposal_id": "dup:bellhaven-of-kettering:001WR41PYNWXCAE2X4", "summary": "Mark 'Kettering Care Centre' (001WR41PYNWXCAE2X4) as a duplicate of 'Bellhaven of Kettering' (0016KTS1UAWBRXS09J) and set it Inactive"}
 {"time": "2026-12-09T22:51:05+00:00", "event": "applied", "proposal_id": "dup:bellhaven-of-port-clinton:001JD2MWRA74LTSN24", "summary": "Mark 'Harborview Nursing & Rehab of Port Clinton' (001JD2MWRA74LTSN24) as a duplicate of 'Bellhaven of Port Clinton' (001UELXDAKFRKB8932) and set it Inactive"}
+{"time": "2026-12-09T22:57:27+00:00", "event": "partial", "proposal_id": "new:bellhaven-at-union-square", "summary": "Create a new account under Bellhaven Senior Living (check the possible existing account first)"}
+{"time": "2026-12-09T22:57:27+00:00", "event": "applied", "proposal_id": "new:bellhaven-at-union-square", "summary": "Create a new account under Bellhaven Senior Living (check the possible existing account first)"}
+{"time": "2026-12-09T22:58:26+00:00", "event": "rejection_undone", "proposal_id": "fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM"}
+{"time": "2026-12-09T22:58:32+00:00", "event": "rejection_undone", "proposal_id": "gone:00116ETS45BL7DTQP7"}
+{"time": "2026-12-09T22:58:37+00:00", "event": "applied", "proposal_id": "fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM", "summary": "Moved from no parent to Bellhaven Senior Living"}
+{"time": "2026-12-09T22:58:42+00:00", "event": "applied", "proposal_id": "gone:00116ETS45BL7DTQP7", "summary": "Set status to Needs Review with a note"}

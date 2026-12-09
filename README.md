@@ -52,11 +52,10 @@ python3 -m unittest         # 88 tests, no internet needed
 
 ## Schedule
 
-Neither is switched on.
-- `schedule/crontab.txt`: daily at 06:30 on the reviewer's Mac. This is the one to use today, because it shares
-  `data/decisions.json` with the review app.
-- `.github/workflows/daily.yml`: the same job on GitHub Actions, manual run only. In production, decisions would
-  move to shared storage.
+- `schedule/crontab.txt`: the schedule I'd use. It runs `run_pipeline.py` daily at 06:30 on the reviewer's Mac,
+  sharing `data/decisions.json` with the review app. Not installed; the one-line install is in the file.
+- `.github/workflows/daily.yml`: the same job on GitHub Actions, manual run only. To run it in the cloud instead,
+  uncomment its schedule and move decisions to shared storage.
 
 Run data is in `data/`: the latest scrape, CRM pull and proposals, plus `decisions.json`, `audit_log.jsonl` and
 `runs/`.

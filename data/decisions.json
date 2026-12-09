@@ -271,33 +271,6 @@
       },
       "refs": {}
     },
-    "fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM": {
-      "state": "rejected",
-      "decided_at": "2026-12-09T22:28:50+00:00",
-      "fingerprint": "a014915a79fb",
-      "snapshot": {
-        "bucket": "Match, Needs Update",
-        "location": "Bellhaven Meadows of Findlay",
-        "account_id": "001UKEFGADQ8YCZ4YM",
-        "account_name": "Bellhaven Meadows of Findlay",
-        "summary": "Moved from no parent to Bellhaven Senior Living",
-        "changes": [
-          {
-            "op": "update_account",
-            "account_id": "001UKEFGADQ8YCZ4YM",
-            "fields": {
-              "parent_id": "0015QAPLGS3FVYEEEM",
-              "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
-            },
-            "before": {
-              "parent_id": "",
-              "note": ""
-            }
-          }
-        ]
-      },
-      "reason": ""
-    },
     "fix:bellhaven-of-chagrin-falls:001RJU1X4NBWC1Q0G7": {
       "state": "applied",
       "decided_at": "2026-12-09T22:36:11+00:00",
@@ -568,33 +541,6 @@
       "refs": {
         "new_account": "001AE4827DBBCF032F"
       }
-    },
-    "gone:00116ETS45BL7DTQP7": {
-      "state": "rejected",
-      "decided_at": "2026-12-09T22:42:15+00:00",
-      "fingerprint": "93252fdae6b6",
-      "snapshot": {
-        "bucket": "In CRM, gone from website",
-        "location": null,
-        "account_id": "00116ETS45BL7DTQP7",
-        "account_name": "Bellhaven Care Center of Alliance",
-        "summary": "Set status to Needs Review with a note",
-        "changes": [
-          {
-            "op": "update_account",
-            "account_id": "00116ETS45BL7DTQP7",
-            "fields": {
-              "status": "Needs Review",
-              "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
-            },
-            "before": {
-              "status": "Active",
-              "note": ""
-            }
-          }
-        ]
-      },
-      "reason": ""
     },
     "fix:bellhaven-of-kettering:0016KTS1UAWBRXS09J": {
       "state": "applied",
@@ -1886,6 +1832,277 @@
               "duplicate_of_account": "001UELXDAKFRKB8932",
               "status": "Inactive",
               "note": "Duplicate of Bellhaven of Port Clinton (001UELXDAKFRKB8932); both describe 'Bellhaven of Port Clinton' on the Bellhaven website, and the kept record is under Bellhaven Senior Living, which likely acquired this community. Marked Inactive because the CRM has no merge."
+            },
+            "result": "ok"
+          }
+        ],
+        "refs": {},
+        "verified": true,
+        "problems": []
+      },
+      "refs": {}
+    },
+    "new:bellhaven-at-union-square": {
+      "state": "applied",
+      "decided_at": "2026-12-09T22:57:27+00:00",
+      "fingerprint": "500e2b74c843",
+      "snapshot": {
+        "bucket": "No CRM account yet",
+        "location": "Bellhaven at Union Square",
+        "account_id": null,
+        "account_name": null,
+        "summary": "Create a new account under Bellhaven Senior Living (check the possible existing account first)",
+        "changes": [
+          {
+            "op": "create_account",
+            "ref": "new_account",
+            "fields": {
+              "name": "Bellhaven at Union Square",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "118 Union Square Dr",
+              "billing_city": "New Albany",
+              "billing_state": "OH",
+              "billing_zip": "43054",
+              "care_type": "Assisted Living",
+              "phone": "(330) 519-9639",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "create",
+            "method": "POST",
+            "path": "/accounts",
+            "account": "New account: Bellhaven at Union Square",
+            "rows": [
+              {
+                "field": "name",
+                "live": "",
+                "new": "Bellhaven at Union Square"
+              },
+              {
+                "field": "parent_id",
+                "live": "",
+                "new": "0015QAPLGS3FVYEEEM"
+              },
+              {
+                "field": "billing_street",
+                "live": "",
+                "new": "118 Union Square Dr"
+              },
+              {
+                "field": "billing_city",
+                "live": "",
+                "new": "New Albany"
+              },
+              {
+                "field": "billing_state",
+                "live": "",
+                "new": "OH"
+              },
+              {
+                "field": "billing_zip",
+                "live": "",
+                "new": "43054"
+              },
+              {
+                "field": "care_type",
+                "live": "",
+                "new": "Assisted Living"
+              },
+              {
+                "field": "phone",
+                "live": "",
+                "new": "(330) 519-9639"
+              },
+              {
+                "field": "status",
+                "live": "",
+                "new": "Active"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Created from the Bellhaven website; no matching CRM account was found."
+              }
+            ],
+            "body": {
+              "name": "Bellhaven at Union Square",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "118 Union Square Dr",
+              "billing_city": "New Albany",
+              "billing_state": "OH",
+              "billing_zip": "43054",
+              "care_type": "Assisted Living",
+              "phone": "(330) 519-9639",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "POST",
+            "path": "/accounts",
+            "body": {
+              "name": "Bellhaven at Union Square",
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "billing_street": "118 Union Square Dr",
+              "billing_city": "New Albany",
+              "billing_state": "OH",
+              "billing_zip": "43054",
+              "care_type": "Assisted Living",
+              "phone": "(330) 519-9639",
+              "status": "Active",
+              "note": "Created from the Bellhaven website; no matching CRM account was found."
+            },
+            "result": "0016BEAF7393255426"
+          }
+        ],
+        "refs": {
+          "new_account": "0016BEAF7393255426"
+        },
+        "verified": true,
+        "problems": []
+      },
+      "refs": {
+        "new_account": "0016BEAF7393255426"
+      }
+    },
+    "fix:bellhaven-meadows-of-findlay:001UKEFGADQ8YCZ4YM": {
+      "state": "applied",
+      "decided_at": "2026-12-09T22:58:36+00:00",
+      "fingerprint": "a014915a79fb",
+      "snapshot": {
+        "bucket": "Match, Needs Update",
+        "location": "Bellhaven Meadows of Findlay",
+        "account_id": "001UKEFGADQ8YCZ4YM",
+        "account_name": "Bellhaven Meadows of Findlay",
+        "summary": "Moved from no parent to Bellhaven Senior Living",
+        "changes": [
+          {
+            "op": "update_account",
+            "account_id": "001UKEFGADQ8YCZ4YM",
+            "fields": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+            },
+            "before": {
+              "parent_id": "",
+              "note": ""
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "update",
+            "method": "PATCH",
+            "path": "/accounts/001UKEFGADQ8YCZ4YM",
+            "account": "Bellhaven Meadows of Findlay",
+            "rows": [
+              {
+                "field": "parent_id",
+                "live": "",
+                "new": "0015QAPLGS3FVYEEEM"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+              }
+            ],
+            "body": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "PATCH",
+            "path": "/accounts/001UKEFGADQ8YCZ4YM",
+            "body": {
+              "parent_id": "0015QAPLGS3FVYEEEM",
+              "note": "Updated from the Bellhaven website: moved from no parent to Bellhaven Senior Living."
+            },
+            "result": "ok"
+          }
+        ],
+        "refs": {},
+        "verified": true,
+        "problems": []
+      },
+      "refs": {}
+    },
+    "gone:00116ETS45BL7DTQP7": {
+      "state": "applied",
+      "decided_at": "2026-12-09T22:58:42+00:00",
+      "fingerprint": "93252fdae6b6",
+      "snapshot": {
+        "bucket": "In CRM, gone from website",
+        "location": null,
+        "account_id": "00116ETS45BL7DTQP7",
+        "account_name": "Bellhaven Care Center of Alliance",
+        "summary": "Set status to Needs Review with a note",
+        "changes": [
+          {
+            "op": "update_account",
+            "account_id": "00116ETS45BL7DTQP7",
+            "fields": {
+              "status": "Needs Review",
+              "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+            },
+            "before": {
+              "status": "Active",
+              "note": ""
+            }
+          }
+        ]
+      },
+      "result": {
+        "dry_run": false,
+        "plan": [
+          {
+            "kind": "update",
+            "method": "PATCH",
+            "path": "/accounts/00116ETS45BL7DTQP7",
+            "account": "Bellhaven Care Center of Alliance",
+            "rows": [
+              {
+                "field": "status",
+                "live": "Active",
+                "new": "Needs Review"
+              },
+              {
+                "field": "note",
+                "live": "",
+                "new": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+              }
+            ],
+            "body": {
+              "status": "Needs Review",
+              "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
+            },
+            "note": ""
+          }
+        ],
+        "requests": [
+          {
+            "method": "PATCH",
+            "path": "/accounts/00116ETS45BL7DTQP7",
+            "body": {
+              "status": "Needs Review",
+              "note": "Not listed on the Bellhaven website at the latest check. Flagged for review, not deactivated."
             },
             "result": "ok"
           }
